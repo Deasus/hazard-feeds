@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:25:39Z",
+ "generated_at": "2026-11-28T21:55:52Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 181,
  "alerts": [
@@ -1750,7 +1750,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Australia",
-   "onset": "Sat, 28 Nov 2026 17:32:22 GMT",
+   "onset": "Sat, 28 Nov 2026 21:47:06 GMT",
    "expires": null,
    "lat": -16.4507444482187,
    "lng": 124.72436560744161,
@@ -1815,7 +1815,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Brazil",
-   "onset": "Sat, 28 Nov 2026 17:30:25 GMT",
+   "onset": "Sat, 28 Nov 2026 21:48:09 GMT",
    "expires": null,
    "lat": -3.45645813290425,
    "lng": -54.327859321233696,
@@ -2168,8 +2168,8 @@
    "area": "Italy",
    "onset": "Sat, 10 Oct 2026 07:04:44 GMT",
    "expires": null,
-   "lat": 40.8358846,
-   "lng": 14.2487679,
+   "lat": 41.492925,
+   "lng": 14.590729,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
