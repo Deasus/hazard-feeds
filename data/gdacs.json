@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T14:22:38Z",
+ "generated_at": "2026-11-28T16:08:24Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 172,
  "alerts": [
@@ -21,7 +21,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Mali",
-   "onset": "Sat, 28 Nov 2026 12:00:10 GMT",
+   "onset": "Sat, 28 Nov 2026 16:00:54 GMT",
    "expires": null,
    "lat": 15.840531465469343,
    "lng": -0.14603323344012853,
@@ -60,7 +60,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan",
-   "onset": "Sat, 28 Nov 2026 12:00:46 GMT",
+   "onset": "Sat, 28 Nov 2026 16:04:18 GMT",
    "expires": null,
    "lat": 8.330452543782481,
    "lng": 31.51956290929399,
@@ -73,7 +73,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan",
-   "onset": "Sat, 28 Nov 2026 12:01:13 GMT",
+   "onset": "Sat, 28 Nov 2026 16:04:07 GMT",
    "expires": null,
    "lat": 6.848728544003752,
    "lng": 26.85389360370129,
@@ -108,7 +108,7 @@
    "_evCode": "EQ"
   },
   {
-   "title": "Orange flood alert in Bolivia",
+   "title": "Green flood alert in Bolivia",
    "event": "Flood",
    "severity": "GREEN",
    "area": "Bolivia",
@@ -1707,7 +1707,7 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Mali",
+   "title": "Green forest fire notification in India",
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "India",
