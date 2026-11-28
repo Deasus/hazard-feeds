@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T16:23:28Z",
+ "generated_at": "2026-11-28T16:38:34Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 174,
  "alerts": [
@@ -374,8 +374,8 @@
    "area": "South Sudan",
    "onset": "Sat, 28 Nov 2026 12:08:14 GMT",
    "expires": null,
-   "lat": 7.993798506262385,
-   "lng": 29.589957226129016,
+   "lat": 7.990283412600408,
+   "lng": 29.589331315439797,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -504,8 +504,8 @@
    "area": "Sudan, South Sudan",
    "onset": "Sat, 28 Nov 2026 12:13:11 GMT",
    "expires": null,
-   "lat": 9.78311316147941,
-   "lng": 30.50405713672345,
+   "lat": 9.782240134025505,
+   "lng": 30.505423144520687,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -528,7 +528,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Brazil",
-   "onset": "Sat, 28 Nov 2026 12:11:14 GMT",
+   "onset": "Sat, 28 Nov 2026 16:21:18 GMT",
    "expires": null,
    "lat": -3.384485283165171,
    "lng": -53.959631896318825,
@@ -589,6 +589,19 @@
    "_evCode": "WF"
   },
   {
+   "title": "Green forest fire notification in Central African Republic",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Central African Republic",
+   "onset": "Thu, 26 Nov 2026 20:04:48 GMT",
+   "expires": null,
+   "lat": 9.125129826819327,
+   "lng": 21.60149355309828,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in Australia",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -597,19 +610,6 @@
    "expires": null,
    "lat": -14.40490053899048,
    "lng": 126.14099743862934,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in Central African Republic",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Central African Republic",
-   "onset": "Thu, 26 Nov 2026 20:04:48 GMT",
-   "expires": null,
-   "lat": 9.126013844115771,
-   "lng": 21.601053899377604,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -723,7 +723,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Bolivia, Brazil",
-   "onset": "Sat, 28 Nov 2026 12:15:41 GMT",
+   "onset": "Sat, 28 Nov 2026 16:31:31 GMT",
    "expires": null,
    "lat": -13.760197493813779,
    "lng": -61.62501543678696,
@@ -764,8 +764,8 @@
    "area": "Mozambique",
    "onset": "Wed, 25 Nov 2026 16:02:42 GMT",
    "expires": null,
-   "lat": -17.834929011275825,
-   "lng": 36.63762611442931,
+   "lat": -17.83487014471847,
+   "lng": 36.63763416431552,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
