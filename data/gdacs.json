@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-28T21:10:35Z",
+ "generated_at": "2026-11-28T21:25:39Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 180,
+ "count": 181,
  "alerts": [
   {
    "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Off E. Coast Of N. Island, N.Z. 28/11/2026 17:10 UTC, [unknown].",
@@ -1414,8 +1414,8 @@
    "area": "South Sudan",
    "onset": "Sat, 28 Nov 2026 12:44:57 GMT",
    "expires": null,
-   "lat": 8.794878611046315,
-   "lng": 29.877982121892572,
+   "lat": 8.794869643105297,
+   "lng": 29.87800636647494,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1427,8 +1427,8 @@
    "area": "Madagascar",
    "onset": "Tue, 24 Nov 2026 12:06:50 GMT",
    "expires": null,
-   "lat": -15.63144920183591,
-   "lng": 48.44422604688198,
+   "lat": -15.631446342055861,
+   "lng": 48.44417059526118,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1440,8 +1440,8 @@
    "area": "Madagascar",
    "onset": "Tue, 24 Nov 2026 12:05:09 GMT",
    "expires": null,
-   "lat": -15.647406352216183,
-   "lng": 48.29750548677672,
+   "lat": -15.647563366554483,
+   "lng": 48.297917106444245,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1453,8 +1453,8 @@
    "area": "South Sudan, Central African Republic",
    "onset": "Sat, 21 Nov 2026 16:02:20 GMT",
    "expires": null,
-   "lat": 8.200213098593006,
-   "lng": 25.157038252769706,
+   "lat": 8.200168516703554,
+   "lng": 25.15751509945576,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1598,6 +1598,19 @@
    "expires": null,
    "lat": -3.524634082981732,
    "lng": -54.336608103457515,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Nigeria",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Nigeria",
+   "onset": "Sat, 28 Nov 2026 21:19:37 GMT",
+   "expires": null,
+   "lat": 9.626000187312304,
+   "lng": 8.90310882872316,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
