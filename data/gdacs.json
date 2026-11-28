@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-28T20:25:10Z",
+ "generated_at": "2026-11-28T20:40:20Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 179,
+ "count": 180,
  "alerts": [
   {
    "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Off E. Coast Of N. Island, N.Z. 28/11/2026 17:10 UTC, [unknown].",
@@ -374,8 +374,8 @@
    "area": "South Sudan",
    "onset": "Sat, 28 Nov 2026 16:12:04 GMT",
    "expires": null,
-   "lat": 7.109200808744264,
-   "lng": 26.55667433686935,
+   "lat": 7.108923567794175,
+   "lng": 26.556515019781557,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -387,8 +387,8 @@
    "area": "Central African Republic",
    "onset": "Sat, 28 Nov 2026 12:08:29 GMT",
    "expires": null,
-   "lat": 9.234599538279436,
-   "lng": 22.320858089620824,
+   "lat": 9.233639898862354,
+   "lng": 22.32046321826615,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -400,8 +400,8 @@
    "area": "Australia",
    "onset": "Fri, 27 Nov 2026 16:04:55 GMT",
    "expires": null,
-   "lat": -14.510145992981204,
-   "lng": 143.4630604321841,
+   "lat": -14.515384361595018,
+   "lng": 143.4645980197526,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -606,10 +606,23 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Brazil",
-   "onset": "Sat, 28 Nov 2026 16:21:18 GMT",
+   "onset": "Sat, 28 Nov 2026 20:20:08 GMT",
    "expires": null,
    "lat": -3.384485283165171,
    "lng": -53.959631896318825,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Cameroon",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Benin, Niger, Burkina Faso",
+   "onset": "Sat, 28 Nov 2026 20:12:16 GMT",
+   "expires": null,
+   "lat": 12.115572531739632,
+   "lng": 2.45871585705289,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -725,8 +738,8 @@
    "area": "Australia",
    "onset": "Wed, 25 Nov 2026 08:02:11 GMT",
    "expires": null,
-   "lat": -17.749327914709518,
-   "lng": 144.53248540461868,
+   "lat": -17.748851192291397,
+   "lng": 144.5326860075586,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -788,7 +801,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Bolivia, Brazil",
-   "onset": "Sat, 28 Nov 2026 16:31:31 GMT",
+   "onset": "Sat, 28 Nov 2026 20:25:46 GMT",
    "expires": null,
    "lat": -13.760197493813779,
    "lng": -61.62501543678696,
