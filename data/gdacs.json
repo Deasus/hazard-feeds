@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T01:12:57Z",
+ "generated_at": "2026-11-29T01:27:59Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 162,
  "alerts": [
@@ -1427,8 +1427,8 @@
    "area": "Brazil",
    "onset": "Wed, 25 Nov 2026 20:10:47 GMT",
    "expires": null,
-   "lat": -3.524634082981732,
-   "lng": -54.336608103457515,
+   "lat": -3.5258848469647437,
+   "lng": -54.33726733088277,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1438,7 +1438,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Nigeria",
-   "onset": "Sat, 28 Nov 2026 21:19:37 GMT",
+   "onset": "Sun, 29 Nov 2026 01:09:28 GMT",
    "expires": null,
    "lat": 9.626000187312304,
    "lng": 8.90310882872316,
