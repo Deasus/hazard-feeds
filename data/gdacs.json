@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:33:08Z",
+ "generated_at": "2026-11-29T14:18:20Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 170,
  "alerts": [
@@ -30,7 +30,7 @@
    "_evCode": "EQ"
   },
   {
-   "title": "Green earthquake (Magnitude 6.7M, Depth:188.422km) in Russia 28/11/2026 13:15 UTC, 60 thousand in MMI IV.",
+   "title": "Green earthquake (Magnitude 6.7M, Depth:191km) in Russia 28/11/2026 13:15 UTC, 250 thousand in MMI IV.",
    "event": "Earthquake",
    "severity": "GREEN",
    "area": "Russia",
