@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T01:27:59Z",
+ "generated_at": "2026-11-29T01:43:06Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 162,
  "alerts": [
@@ -1453,8 +1453,8 @@
    "area": "Brazil",
    "onset": "Wed, 25 Nov 2026 12:12:01 GMT",
    "expires": null,
-   "lat": -1.237461998436504,
-   "lng": -54.05035118029252,
+   "lat": -1.241116069910766,
+   "lng": -54.04958996672344,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1479,8 +1479,8 @@
    "area": "Brazil",
    "onset": "Mon, 23 Nov 2026 08:08:10 GMT",
    "expires": null,
-   "lat": -1.2269489042922965,
-   "lng": -53.83114594011114,
+   "lat": -1.2266294203334767,
+   "lng": -53.83103852842715,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1492,8 +1492,8 @@
    "area": "Australia",
    "onset": "Sun, 15 Nov 2026 12:01:19 GMT",
    "expires": null,
-   "lat": -19.134515708272183,
-   "lng": 122.27624112254244,
+   "lat": -19.134410664476437,
+   "lng": 122.27281584175931,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
