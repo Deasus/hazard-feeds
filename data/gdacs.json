@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T16:29:28Z",
+ "generated_at": "2026-11-30T16:44:35Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 173,
  "alerts": [
@@ -983,7 +983,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Brazil",
-   "onset": "Mon, 30 Nov 2026 12:25:31 GMT",
+   "onset": "Mon, 30 Nov 2026 16:27:18 GMT",
    "expires": null,
    "lat": -0.538067903121914,
    "lng": -49.56867553462941,
@@ -1074,7 +1074,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Mozambique",
-   "onset": "Mon, 30 Nov 2026 12:24:56 GMT",
+   "onset": "Mon, 30 Nov 2026 16:26:35 GMT",
    "expires": null,
    "lat": -18.708709940014998,
    "lng": 35.9126381033218,
