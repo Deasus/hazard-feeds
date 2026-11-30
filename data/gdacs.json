@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-11-30T13:28:02Z",
+ "generated_at": "2026-11-30T14:13:26Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 171,
+ "count": 172,
  "alerts": [
+  {
+   "title": "Green earthquake (Magnitude 6.8M, Depth:145.107km) in Mexico 30/11/2026 13:36 UTC, 1.4 million in MMI V.",
+   "event": "Earthquake",
+   "severity": "GREEN",
+   "area": "Mexico",
+   "onset": "Mon, 30 Nov 2026 13:46:55 GMT",
+   "expires": null,
+   "lat": 16.4862,
+   "lng": -93.5133,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "EQ"
+  },
   {
    "title": "Green earthquake (Magnitude 5.6M, Depth:10km) in Rat Islands, Aleutian Islands 30/11/2026 03:35 UTC, [unknown].",
    "event": "Earthquake",
