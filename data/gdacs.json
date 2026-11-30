@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T00:37:48Z",
+ "generated_at": "2026-11-30T00:52:48Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 158,
  "alerts": [
@@ -1555,7 +1555,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Nigeria",
-   "onset": "Sun, 29 Nov 2026 20:38:24 GMT",
+   "onset": "Mon, 30 Nov 2026 00:36:13 GMT",
    "expires": null,
    "lat": 9.626000187312304,
    "lng": 8.90310882872316,
