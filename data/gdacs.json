@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T07:10:18Z",
+ "generated_at": "2026-11-30T07:25:21Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 164,
+ "count": 165,
  "alerts": [
   {
    "title": "Green earthquake (Magnitude 5.6M, Depth:10km) in Rat Islands, Aleutian Islands 30/11/2026 03:35 UTC, [unknown].",
@@ -119,6 +119,19 @@
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
+  },
+  {
+   "title": "Green flood alert in Libya",
+   "event": "Flood",
+   "severity": "GREEN",
+   "area": "Libya",
+   "onset": "Mon, 30 Nov 2026 07:13:56 GMT",
+   "expires": null,
+   "lat": 32.8392065,
+   "lng": 13.1530745,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "FL"
   },
   {
    "title": "Green flood alert in Vietnam",
@@ -1174,19 +1187,6 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Brazil",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Brazil",
-   "onset": "Fri, 27 Nov 2026 08:28:06 GMT",
-   "expires": null,
-   "lat": -2.2471979235926143,
-   "lng": -46.48790261138102,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in Togo, Burkina Faso, Benin",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -1208,6 +1208,19 @@
    "expires": null,
    "lat": 8.136871131366284,
    "lng": 26.220067294720913,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Brazil",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Brazil",
+   "onset": "Fri, 27 Nov 2026 08:28:06 GMT",
+   "expires": null,
+   "lat": -2.2471979235926143,
+   "lng": -46.48790261138102,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
