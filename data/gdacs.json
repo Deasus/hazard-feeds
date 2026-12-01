@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-01T00:33:23Z",
+ "generated_at": "2026-12-01T00:48:28Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 155,
+ "count": 157,
  "alerts": [
   {
    "title": "Green earthquake (Magnitude 6.8M, Depth:138.61km) in Mexico 30/11/2026 13:36 UTC, 1.5 million in MMI V.",
@@ -944,7 +944,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Mozambique",
-   "onset": "Mon, 30 Nov 2026 20:14:22 GMT",
+   "onset": "Tue, 01 Dec 2026 00:28:15 GMT",
    "expires": null,
    "lat": -18.708709940014998,
    "lng": 35.9126381033218,
@@ -1011,8 +1011,8 @@
    "area": "Australia",
    "onset": "Thu, 26 Nov 2026 08:02:36 GMT",
    "expires": null,
-   "lat": -14.39006100083812,
-   "lng": 126.14635854036237,
+   "lat": -14.389857153910567,
+   "lng": 126.14616852865161,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1037,8 +1037,8 @@
    "area": "South Sudan",
    "onset": "Sun, 29 Nov 2026 16:23:19 GMT",
    "expires": null,
-   "lat": 8.947086877006333,
-   "lng": 32.707691174694176,
+   "lat": 8.952412120714877,
+   "lng": 32.71418701609648,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1050,8 +1050,21 @@
    "area": "Brazil",
    "onset": "Mon, 30 Nov 2026 20:14:36 GMT",
    "expires": null,
-   "lat": -0.538067903121914,
-   "lng": -49.56867553462941,
+   "lat": -0.5327632292910796,
+   "lng": -49.569724407489325,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Tue, 01 Dec 2026 00:29:08 GMT",
+   "expires": null,
+   "lat": -16.95625863588458,
+   "lng": 125.3863022725499,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1169,6 +1182,19 @@
    "expires": null,
    "lat": -8.207351145142766,
    "lng": 143.38069696294284,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Brazil",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Brazil",
+   "onset": "Tue, 01 Dec 2026 00:41:35 GMT",
+   "expires": null,
+   "lat": -1.3879345221759307,
+   "lng": -53.565688574407964,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
