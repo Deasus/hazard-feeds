@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-01T16:55:57Z",
+ "generated_at": "2026-12-01T17:11:04Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 172,
+ "count": 173,
  "alerts": [
   {
    "title": "Green earthquake (Magnitude 6.8M, Depth:138.61km) in Mexico 30/11/2026 13:36 UTC, 1.5 million in MMI V.",
@@ -1518,8 +1518,8 @@
    "area": "Brazil",
    "onset": "Mon, 23 Nov 2026 00:03:45 GMT",
    "expires": null,
-   "lat": -1.2335013694118455,
-   "lng": -51.7693543806135,
+   "lat": -1.2334670501502565,
+   "lng": -51.769296052033006,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1529,7 +1529,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Madagascar",
-   "onset": "Tue, 01 Dec 2026 12:41:41 GMT",
+   "onset": "Tue, 01 Dec 2026 16:57:54 GMT",
    "expires": null,
    "lat": -15.675924899055865,
    "lng": 48.17539475919218,
@@ -1557,8 +1557,8 @@
    "area": "Brazil",
    "onset": "Thu, 26 Nov 2026 00:07:46 GMT",
    "expires": null,
-   "lat": 1.6851228817177408,
-   "lng": -50.58215875541218,
+   "lat": 1.6851100099152057,
+   "lng": -50.58214117940989,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1570,8 +1570,8 @@
    "area": "Brazil",
    "onset": "Tue, 24 Nov 2026 08:05:56 GMT",
    "expires": null,
-   "lat": -0.3563418479093173,
-   "lng": -51.65114557698999,
+   "lat": -0.3563404431872348,
+   "lng": -51.65114693760463,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1637,6 +1637,19 @@
    "expires": null,
    "lat": -3.2040263267300784,
    "lng": -54.56420471847058,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in India",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "India",
+   "onset": "Tue, 01 Dec 2026 16:59:49 GMT",
+   "expires": null,
+   "lat": 25.72871389861626,
+   "lng": 78.08305828340916,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
