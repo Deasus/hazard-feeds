@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:42:55Z",
+ "generated_at": "2026-12-01T20:58:02Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 180,
  "alerts": [
@@ -1297,8 +1297,8 @@
    "area": "South Sudan",
    "onset": "Sun, 29 Nov 2026 16:23:19 GMT",
    "expires": null,
-   "lat": 8.952560470521078,
-   "lng": 32.71429127157077,
+   "lat": 8.952588772228106,
+   "lng": 32.71465322642749,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1323,8 +1323,8 @@
    "area": "Central African Republic",
    "onset": "Thu, 26 Nov 2026 20:04:48 GMT",
    "expires": null,
-   "lat": 9.11829494124271,
-   "lng": 21.60518144113228,
+   "lat": 9.112912270979088,
+   "lng": 21.606521919564557,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
