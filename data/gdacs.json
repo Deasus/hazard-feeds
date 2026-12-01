@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T04:20:07Z",
+ "generated_at": "2026-12-01T04:35:05Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 158,
  "alerts": [
@@ -489,7 +489,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Central African Republic",
-   "onset": "Tue, 01 Dec 2026 00:12:57 GMT",
+   "onset": "Tue, 01 Dec 2026 04:16:14 GMT",
    "expires": null,
    "lat": 9.085332822903464,
    "lng": 21.48612432373493,
