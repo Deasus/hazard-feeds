@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T05:32:16Z",
+ "generated_at": "2026-12-02T07:17:57Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 151,
  "alerts": [
@@ -576,7 +576,7 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Ethiopia, South Sudan",
+   "title": "Green forest fire notification in South Sudan",
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan",
@@ -1031,7 +1031,7 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Cameroon",
+   "title": "Green forest fire notification in Benin, Niger, Burkina Faso",
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Benin, Niger, Burkina Faso",
