@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:33:30Z",
+ "generated_at": "2026-12-02T08:48:42Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 158,
  "alerts": [
@@ -1499,19 +1499,6 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Brazil",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Brazil",
-   "onset": "Tue, 24 Nov 2026 08:05:56 GMT",
-   "expires": null,
-   "lat": -0.35529004281417237,
-   "lng": -51.652464610419464,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in Madagascar",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -1594,6 +1581,19 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Brazil",
+   "onset": "Tue, 24 Nov 2026 08:05:56 GMT",
+   "expires": null,
+   "lat": -0.3535665389801439,
+   "lng": -51.654436324029454,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Brazil",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Brazil",
    "onset": "Thu, 26 Nov 2026 00:07:46 GMT",
    "expires": null,
    "lat": 1.6807560303654725,
@@ -1659,10 +1659,10 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Madagascar",
-   "onset": "Tue, 24 Nov 2026 12:05:09 GMT",
+   "onset": "Tue, 24 Nov 2026 12:06:50 GMT",
    "expires": null,
-   "lat": -15.647526828221041,
-   "lng": 48.29772581412573,
+   "lat": -15.631471673773346,
+   "lng": 48.444176600730565,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1672,10 +1672,10 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Madagascar",
-   "onset": "Tue, 24 Nov 2026 12:06:50 GMT",
+   "onset": "Tue, 24 Nov 2026 12:05:09 GMT",
    "expires": null,
-   "lat": -15.631471673773346,
-   "lng": 48.444176600730565,
+   "lat": -15.647526828221041,
+   "lng": 48.29772581412573,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
