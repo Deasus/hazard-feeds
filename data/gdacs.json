@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T13:05:40Z",
+ "generated_at": "2026-12-02T13:20:49Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 165,
  "alerts": [
@@ -1401,8 +1401,8 @@
    "area": "Brazil",
    "onset": "Wed, 02 Dec 2026 08:19:11 GMT",
    "expires": null,
-   "lat": -0.9901135622997256,
-   "lng": -53.2327673870404,
+   "lat": -0.990271959450491,
+   "lng": -53.23301601705119,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1440,8 +1440,8 @@
    "area": "Brazil",
    "onset": "Tue, 01 Dec 2026 04:38:49 GMT",
    "expires": null,
-   "lat": -1.3879771606934888,
-   "lng": -53.565693495927206,
+   "lat": -1.3883961423206608,
+   "lng": -53.56604220929239,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
