@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T03:28:02Z",
+ "generated_at": "2026-12-03T03:43:07Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 144,
  "alerts": [
@@ -17,11 +17,11 @@
    "_evCode": "FL"
   },
   {
-   "title": "Green earthquake (Magnitude 5.6M, Depth:10km) in Southeast Of Easter Island 03/12/2026 02:57 UTC, No people affected in 100km.",
+   "title": "Green earthquake (Magnitude 5.6M, Depth:10km) in Southeast Of Easter Island 03/12/2026 02:57 UTC, [unknown].",
    "event": "Earthquake",
    "severity": "GREEN",
    "area": "Southeast Of Easter Island",
-   "onset": "Thu, 03 Dec 2026 03:24:45 GMT",
+   "onset": "Thu, 03 Dec 2026 03:23:22 GMT",
    "expires": null,
    "lat": -35.7254,
    "lng": -102.7044,
