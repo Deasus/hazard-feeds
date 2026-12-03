@@ -2,24 +2,24 @@
  "feeds": {
   "gdacs": {
    "upstream": "https://www.gdacs.org/xml/rss.xml",
-   "last_attempt": "2026-12-03T18:20:25Z",
+   "last_attempt": "2026-12-03T18:35:31Z",
    "ok": true,
    "count": 156,
-   "last_success": "2026-12-03T18:20:25Z",
+   "last_success": "2026-12-03T18:35:31Z",
    "error": null,
-   "last_change": "2026-12-03T17:50:11Z",
+   "last_change": "2026-12-03T17:35:04Z",
    "last_failure": "2026-12-02T19:54:31Z"
   },
   "volcano": {
    "upstream": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=VO&alertlevel=green;orange;red",
-   "last_attempt": "2026-12-03T18:20:25Z",
+   "last_attempt": "2026-12-03T18:35:31Z",
    "ok": true,
    "count": 23,
-   "last_success": "2026-12-03T18:20:25Z",
+   "last_success": "2026-12-03T18:35:31Z",
    "error": null,
    "last_change": "2026-11-27T19:44:40Z",
    "last_failure": "2026-12-02T19:54:31Z"
   }
  },
- "generated_at": "2026-12-03T18:20:25Z"
+ "generated_at": "2026-12-03T18:35:31Z"
 }
