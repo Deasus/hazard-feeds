@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-03T17:50:11Z",
+ "generated_at": "2026-12-03T20:06:19Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 156,
+ "count": 157,
  "alerts": [
   {
    "title": "Green flood alert in Indonesia",
@@ -62,8 +62,8 @@
    "area": "Australia",
    "onset": "Thu, 03 Dec 2026 16:01:45 GMT",
    "expires": null,
-   "lat": -18.770147606281334,
-   "lng": 145.69974180404816,
+   "lat": -18.770284314299683,
+   "lng": 145.6998358076128,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -75,8 +75,8 @@
    "area": "Australia",
    "onset": "Thu, 03 Dec 2026 16:02:36 GMT",
    "expires": null,
-   "lat": -18.648550456804443,
-   "lng": 145.68780639147556,
+   "lat": -18.648663367099395,
+   "lng": 145.68762436906454,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -90,6 +90,19 @@
    "expires": null,
    "lat": -17.475783857381366,
    "lng": 126.04545683738947,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Nigeria",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Thu, 03 Dec 2026 20:01:56 GMT",
+   "expires": null,
+   "lat": -20.40948501644218,
+   "lng": 134.82303997979125,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
