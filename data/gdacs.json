@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-03T13:02:36Z",
+ "generated_at": "2026-12-03T15:18:46Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 150,
+ "count": 151,
  "alerts": [
   {
    "title": "Green flood alert in Indonesia",
@@ -15,6 +15,19 @@
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
+  },
+  {
+   "title": "Green notification for tropical cyclone SIX-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
+   "event": "Tropical Cyclone",
+   "severity": "GREEN",
+   "area": "Solomon Islands",
+   "onset": "Thu, 03 Dec 2026 15:06:03 GMT",
+   "expires": null,
+   "lat": -10.2,
+   "lng": 175.4,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "TC"
   },
   {
    "title": "Green earthquake (Magnitude 5.7M, Depth:17.966km) in Rat Islands, Aleutian Islands 03/12/2026 10:59 UTC, [unknown].",
