@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T20:38:10Z",
+ "generated_at": "2026-12-04T22:54:08Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 157,
+ "count": 158,
  "alerts": [
   {
    "title": "Green flood alert in Indonesia",
@@ -15,6 +15,19 @@
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
+  },
+  {
+   "title": "Green earthquake (Magnitude 6.4M, Depth:575.302km) in Fiji Islands Region 04/12/2026 22:15 UTC, No people affected in 100km.",
+   "event": "Earthquake",
+   "severity": "GREEN",
+   "area": "Fiji Islands Region",
+   "onset": "Fri, 04 Dec 2026 22:35:26 GMT",
+   "expires": null,
+   "lat": -21.9251,
+   "lng": -179.5892,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "EQ"
   },
   {
    "title": "Green forest fire notification in South Sudan",
