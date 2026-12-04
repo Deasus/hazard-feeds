@@ -2,24 +2,24 @@
  "feeds": {
   "gdacs": {
    "upstream": "https://www.gdacs.org/xml/rss.xml",
-   "last_attempt": "2026-12-04T03:45:23Z",
+   "last_attempt": "2026-12-04T04:00:35Z",
    "ok": true,
    "count": 141,
-   "last_success": "2026-12-04T03:45:23Z",
+   "last_success": "2026-12-04T04:00:35Z",
    "error": null,
-   "last_change": "2026-12-04T02:44:55Z",
+   "last_change": "2026-12-04T02:29:51Z",
    "last_failure": "2026-12-02T19:54:31Z"
   },
   "volcano": {
    "upstream": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=VO&alertlevel=green;orange;red",
-   "last_attempt": "2026-12-04T03:45:23Z",
-   "ok": true,
+   "last_attempt": "2026-12-04T04:00:35Z",
+   "ok": false,
    "count": 23,
-   "last_success": "2026-12-04T03:45:23Z",
-   "error": null,
+   "last_success": "2026-12-04T03:30:15Z",
+   "error": "RuntimeError: fetch failed after 3 attempts: The read operation timed out",
    "last_change": "2026-11-27T19:44:40Z",
-   "last_failure": "2026-12-03T20:06:19Z"
+   "last_failure": "2026-12-04T04:00:35Z"
   }
  },
- "generated_at": "2026-12-04T03:45:23Z"
+ "generated_at": "2026-12-04T04:00:35Z"
 }
