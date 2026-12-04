@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T00:39:15Z",
+ "generated_at": "2026-12-04T02:29:51Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 141,
  "alerts": [
@@ -17,14 +17,14 @@
    "_evCode": "FL"
   },
   {
-   "title": "Green notification for tropical cyclone SIX-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
+   "title": "Green notification for tropical cyclone XAVIER-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
    "event": "Tropical Cyclone",
    "severity": "GREEN",
    "area": "Solomon Islands",
    "onset": "Thu, 03 Dec 2026 15:06:03 GMT",
    "expires": null,
-   "lat": -10.2,
-   "lng": 175.4,
+   "lat": -10.7,
+   "lng": 174.0,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "TC"
