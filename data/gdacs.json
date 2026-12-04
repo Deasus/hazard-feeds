@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:36:17Z",
+ "generated_at": "2026-12-04T19:22:34Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 155,
  "alerts": [
@@ -75,8 +75,8 @@
    "area": "Global",
    "onset": "Fri, 04 Dec 2026 08:05:09 GMT",
    "expires": null,
-   "lat": -5.43,
-   "lng": 87.26,
+   "lat": -5.35,
+   "lng": 87.11,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "TC"
