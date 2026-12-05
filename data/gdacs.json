@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T01:40:28Z",
+ "generated_at": "2026-12-05T02:25:43Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 143,
  "alerts": [
@@ -75,8 +75,8 @@
    "area": "Solomon Islands",
    "onset": "Thu, 03 Dec 2026 15:06:03 GMT",
    "expires": null,
-   "lat": -11.2,
-   "lng": 171.5,
+   "lat": -11.0,
+   "lng": 169.0,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "TC"
