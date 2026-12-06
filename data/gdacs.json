@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:44:04Z",
+ "generated_at": "2026-12-06T20:59:10Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 155,
  "alerts": [
@@ -1516,7 +1516,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan",
-   "onset": "Sun, 06 Dec 2026 16:55:49 GMT",
+   "onset": "Sun, 06 Dec 2026 20:26:42 GMT",
    "expires": null,
    "lat": 8.256692535531181,
    "lng": 28.79061755015778,
@@ -1583,8 +1583,8 @@
    "area": "Ethiopia, South Sudan",
    "onset": "Sun, 29 Nov 2026 04:03:36 GMT",
    "expires": null,
-   "lat": 8.210549577434197,
-   "lng": 33.53700088646304,
+   "lat": 8.210564401402001,
+   "lng": 33.53700122683031,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1609,8 +1609,8 @@
    "area": "Nigeria",
    "onset": "Wed, 02 Dec 2026 12:39:35 GMT",
    "expires": null,
-   "lat": 9.087801043270295,
-   "lng": 10.732433289157635,
+   "lat": 9.087743316756265,
+   "lng": 10.732463355811307,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1635,8 +1635,8 @@
    "area": "Benin, Niger, Burkina Faso",
    "onset": "Sat, 28 Nov 2026 20:12:16 GMT",
    "expires": null,
-   "lat": 12.09658500877591,
-   "lng": 2.531125614220051,
+   "lat": 12.09642647892138,
+   "lng": 2.532625144642017,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1648,8 +1648,8 @@
    "area": "Australia",
    "onset": "Tue, 01 Dec 2026 08:08:41 GMT",
    "expires": null,
-   "lat": -19.46770501882852,
-   "lng": 144.91504876697852,
+   "lat": -19.467731240980555,
+   "lng": 144.91542558848508,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1726,8 +1726,8 @@
    "area": "Australia",
    "onset": "Fri, 04 Dec 2026 08:29:35 GMT",
    "expires": null,
-   "lat": -13.03790487433158,
-   "lng": 143.07263980067574,
+   "lat": -13.037910480086877,
+   "lng": 143.0727607862193,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1739,8 +1739,8 @@
    "area": "Central African Republic",
    "onset": "Thu, 26 Nov 2026 20:04:48 GMT",
    "expires": null,
-   "lat": 9.040220657461697,
-   "lng": 21.575511620560203,
+   "lat": 9.03916355377805,
+   "lng": 21.576643070668123,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
