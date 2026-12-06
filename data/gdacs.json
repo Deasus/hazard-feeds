@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-06T05:37:46Z",
+ "generated_at": "2026-12-06T06:53:09Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 135,
+ "count": 136,
  "alerts": [
   {
    "title": "Green flood alert in Indonesia",
@@ -15,6 +15,19 @@
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
+  },
+  {
+   "title": "Green earthquake (Magnitude 5.6M, Depth:588.668km) in Indonesia 06/12/2026 06:03 UTC, 710 thousand in 100km.",
+   "event": "Earthquake",
+   "severity": "GREEN",
+   "area": "Indonesia",
+   "onset": "Sun, 06 Dec 2026 06:17:05 GMT",
+   "expires": null,
+   "lat": -6.1264,
+   "lng": 113.084,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "EQ"
   },
   {
    "title": "Green earthquake (Magnitude 6.1M, Depth:10km) in Southern East Pacific Rise 05/12/2026 05:49 UTC, [unknown].",
