@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-27T19:44:40Z",
+ "generated_at": "2026-12-06T22:29:45Z",
  "upstream": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=VO&alertlevel=green;orange;red",
- "count": 23,
+ "count": 22,
  "alerts": [
   {
    "title": "Eruption Mayon (Philippines)",
@@ -285,19 +285,6 @@
    "expires": null,
    "lat": 13.257,
    "lng": 123.685,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "VO"
-  },
-  {
-   "title": "Eruption Kilauea (United States)",
-   "event": "Volcano",
-   "severity": "GREEN",
-   "area": "United States",
-   "onset": "2025-12-06T20:53:00",
-   "expires": null,
-   "lat": 19.421,
-   "lng": -155.287,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "VO"
