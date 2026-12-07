@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:32:55Z",
+ "generated_at": "2026-12-07T05:48:02Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 136,
  "alerts": [
@@ -931,19 +931,6 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Australia",
-   "onset": "Mon, 30 Nov 2026 08:00:17 GMT",
-   "expires": null,
-   "lat": -17.35803284499284,
-   "lng": 124.42244721896915,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in Australia",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Australia",
    "onset": "Wed, 02 Dec 2026 16:03:19 GMT",
    "expires": null,
    "lat": -22.057456369894293,
@@ -961,6 +948,19 @@
    "expires": null,
    "lat": 12.330583795778296,
    "lng": 5.962412271449879,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Mon, 30 Nov 2026 08:00:17 GMT",
+   "expires": null,
+   "lat": -17.35803284499284,
+   "lng": 124.42244721896915,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1551,19 +1551,6 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Sudan, South Sudan",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Sudan, South Sudan",
-   "onset": "Sat, 28 Nov 2026 12:13:11 GMT",
-   "expires": null,
-   "lat": 9.776320863670355,
-   "lng": 30.533283680984425,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in Australia",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -1572,6 +1559,19 @@
    "expires": null,
    "lat": -14.533754156805141,
    "lng": 126.13661382750735,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Sudan, South Sudan",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Sudan, South Sudan",
+   "onset": "Sat, 28 Nov 2026 12:13:11 GMT",
+   "expires": null,
+   "lat": 9.776320863670355,
+   "lng": 30.533283680984425,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1746,19 +1746,6 @@
    "_evCode": "DR"
   },
   {
-   "title": "Drought is on going in Brazil",
-   "event": "Drought",
-   "severity": "GREEN",
-   "area": "Brazil",
-   "onset": "Mon, 21 Sep 2026 14:58:16 GMT",
-   "expires": null,
-   "lat": -10.702,
-   "lng": -37.804,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "DR"
-  },
-  {
    "title": "Drought is on going in Aruba, , Brazil, Colombia, Costa Rica, , French Guiana, Guyana, Panama, Suriname, Venezuela",
    "event": "Drought",
    "severity": "ORANGE",
@@ -1769,6 +1756,19 @@
    "lng": -66.243,
    "source": "GDACS",
    "_gdacsLevel": "ORANGE",
+   "_evCode": "DR"
+  },
+  {
+   "title": "Drought is on going in Brazil",
+   "event": "Drought",
+   "severity": "GREEN",
+   "area": "Brazil",
+   "onset": "Mon, 21 Sep 2026 14:58:16 GMT",
+   "expires": null,
+   "lat": -10.702,
+   "lng": -37.804,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
    "_evCode": "DR"
   }
  ]
