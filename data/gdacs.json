@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:51:49Z",
+ "generated_at": "2026-12-07T15:07:19Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 145,
  "alerts": [
@@ -56,7 +56,7 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Central African Republic, Sudan",
+   "title": "Green forest fire notification in Australia",
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Australia",
