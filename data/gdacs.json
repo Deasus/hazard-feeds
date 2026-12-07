@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T01:46:22Z",
+ "generated_at": "2026-12-07T05:17:51Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 136,
  "alerts": [
@@ -1239,19 +1239,6 @@
    "_evCode": "FL"
   },
   {
-   "title": "Green forest fire notification in Australia",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Australia",
-   "onset": "Wed, 02 Dec 2026 16:08:27 GMT",
-   "expires": null,
-   "lat": -18.227761848123848,
-   "lng": 133.29557498366395,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in Ghana",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -1273,6 +1260,19 @@
    "expires": null,
    "lat": -15.870470329358232,
    "lng": 131.26713072021855,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Wed, 02 Dec 2026 16:08:27 GMT",
+   "expires": null,
+   "lat": -18.227761848123848,
+   "lng": 133.29557498366395,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1330,6 +1330,19 @@
    "_evCode": "FL"
   },
   {
+   "title": "Green forest fire notification in Brazil",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Brazil",
+   "onset": "Fri, 04 Dec 2026 00:14:46 GMT",
+   "expires": null,
+   "lat": -0.09720939671469818,
+   "lng": -50.80320597132758,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in Ghana",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -1351,19 +1364,6 @@
    "expires": null,
    "lat": 10.943751584206442,
    "lng": 1.2356081759483644,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in Brazil",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Brazil",
-   "onset": "Fri, 04 Dec 2026 00:14:46 GMT",
-   "expires": null,
-   "lat": -0.09720939671469818,
-   "lng": -50.80320597132758,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1746,19 +1746,6 @@
    "_evCode": "DR"
   },
   {
-   "title": "Drought is on going in Aruba, , Brazil, Colombia, Costa Rica, , French Guiana, Guyana, Panama, Suriname, Venezuela",
-   "event": "Drought",
-   "severity": "ORANGE",
-   "area": "Aruba, , Brazil, Colombia, Costa Rica, , French Guiana, Guyana, Panama, Suriname, Venezuela",
-   "onset": "Fri, 03 Jul 2026 12:57:35 GMT",
-   "expires": null,
-   "lat": 7.036,
-   "lng": -66.243,
-   "source": "GDACS",
-   "_gdacsLevel": "ORANGE",
-   "_evCode": "DR"
-  },
-  {
    "title": "Drought is on going in Brazil",
    "event": "Drought",
    "severity": "GREEN",
@@ -1769,6 +1756,19 @@
    "lng": -37.804,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
+   "_evCode": "DR"
+  },
+  {
+   "title": "Drought is on going in Aruba, , Brazil, Colombia, Costa Rica, , French Guiana, Guyana, Panama, Suriname, Venezuela",
+   "event": "Drought",
+   "severity": "ORANGE",
+   "area": "Aruba, , Brazil, Colombia, Costa Rica, , French Guiana, Guyana, Panama, Suriname, Venezuela",
+   "onset": "Fri, 03 Jul 2026 12:57:35 GMT",
+   "expires": null,
+   "lat": 7.036,
+   "lng": -66.243,
+   "source": "GDACS",
+   "_gdacsLevel": "ORANGE",
    "_evCode": "DR"
   }
  ]
