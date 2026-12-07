@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T01:01:04Z",
+ "generated_at": "2026-12-07T01:16:03Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 136,
  "alerts": [
@@ -1256,7 +1256,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Ghana",
-   "onset": "Sun, 06 Dec 2026 20:22:59 GMT",
+   "onset": "Mon, 07 Dec 2026 00:58:26 GMT",
    "expires": null,
    "lat": 9.331636231209087,
    "lng": -2.187192938394127,
@@ -1282,7 +1282,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan",
-   "onset": "Sun, 06 Dec 2026 20:22:25 GMT",
+   "onset": "Mon, 07 Dec 2026 00:55:50 GMT",
    "expires": null,
    "lat": 8.433973333867783,
    "lng": 25.49149889581876,
@@ -1373,7 +1373,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Côte d'Ivoire",
-   "onset": "Sun, 06 Dec 2026 20:24:07 GMT",
+   "onset": "Mon, 07 Dec 2026 01:04:55 GMT",
    "expires": null,
    "lat": 8.922487581345353,
    "lng": -3.3510361481766777,
