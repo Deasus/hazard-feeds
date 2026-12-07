@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T00:45:50Z",
+ "generated_at": "2026-12-07T01:01:04Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 136,
  "alerts": [
@@ -1126,7 +1126,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Ghana",
-   "onset": "Sun, 06 Dec 2026 20:21:09 GMT",
+   "onset": "Mon, 07 Dec 2026 00:44:23 GMT",
    "expires": null,
    "lat": 9.75275421125634,
    "lng": -2.018599822162446,
@@ -1206,8 +1206,8 @@
    "area": "Australia",
    "onset": "Fri, 04 Dec 2026 16:12:48 GMT",
    "expires": null,
-   "lat": -19.192691306963077,
-   "lng": 142.07160453268287,
+   "lat": -19.192828966903807,
+   "lng": 142.0717055823318,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1217,7 +1217,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Nigeria",
-   "onset": "Sun, 06 Dec 2026 20:21:44 GMT",
+   "onset": "Mon, 07 Dec 2026 00:35:55 GMT",
    "expires": null,
    "lat": 12.264239636356114,
    "lng": 5.8816147663328815,
@@ -1310,8 +1310,8 @@
    "area": "Australia",
    "onset": "Tue, 01 Dec 2026 08:04:20 GMT",
    "expires": null,
-   "lat": -17.429063690439556,
-   "lng": 122.75780072594517,
+   "lat": -17.429096755408512,
+   "lng": 122.75780049010125,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
