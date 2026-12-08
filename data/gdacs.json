@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T20:36:19Z",
+ "generated_at": "2026-12-08T20:51:28Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 171,
+ "count": 172,
  "alerts": [
   {
    "title": "Green notification for tropical cyclone SIX-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
@@ -10,8 +10,8 @@
    "area": "Global",
    "onset": "Tue, 08 Dec 2026 08:35:49 GMT",
    "expires": null,
-   "lat": 3.4,
-   "lng": 80.1,
+   "lat": 3.3,
+   "lng": 79.6,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "TC"
@@ -1323,8 +1323,8 @@
    "area": "Benin, Niger",
    "onset": "Fri, 04 Dec 2026 04:09:49 GMT",
    "expires": null,
-   "lat": 12.311544454910965,
-   "lng": 2.676945226385228,
+   "lat": 12.312462491893019,
+   "lng": 2.677885617640351,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1351,6 +1351,19 @@
    "expires": null,
    "lat": -14.77488768990056,
    "lng": 127.48476304929531,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Central African Republic",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Central African Republic",
+   "onset": "Tue, 08 Dec 2026 20:37:19 GMT",
+   "expires": null,
+   "lat": 8.47339333726933,
+   "lng": 19.578785934932487,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
