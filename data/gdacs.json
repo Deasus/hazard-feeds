@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-12-08T08:44:59Z",
+ "generated_at": "2026-12-08T09:00:14Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 141,
+ "count": 142,
  "alerts": [
+  {
+   "title": "Green notification for tropical cyclone SIX-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
+   "event": "Tropical Cyclone",
+   "severity": "GREEN",
+   "area": "Global",
+   "onset": "Tue, 08 Dec 2026 08:35:49 GMT",
+   "expires": null,
+   "lat": 3.6,
+   "lng": 80.8,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "TC"
+  },
   {
    "title": "Green flood alert in Indonesia",
    "event": "Flood",
@@ -1256,7 +1269,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Nigeria",
-   "onset": "Tue, 08 Dec 2026 00:34:56 GMT",
+   "onset": "Tue, 08 Dec 2026 08:39:09 GMT",
    "expires": null,
    "lat": 12.264239636356114,
    "lng": 5.8816147663328815,
@@ -1425,7 +1438,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Côte d'Ivoire",
-   "onset": "Tue, 08 Dec 2026 00:47:37 GMT",
+   "onset": "Tue, 08 Dec 2026 08:46:21 GMT",
    "expires": null,
    "lat": 8.922487581345353,
    "lng": -3.3510361481766777,
