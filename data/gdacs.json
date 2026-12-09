@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T01:08:36Z",
+ "generated_at": "2026-12-09T01:23:38Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 160,
  "alerts": [
@@ -1724,7 +1724,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Côte d'Ivoire",
-   "onset": "Tue, 08 Dec 2026 21:03:10 GMT",
+   "onset": "Wed, 09 Dec 2026 01:07:28 GMT",
    "expires": null,
    "lat": 8.922487581345353,
    "lng": -3.3510361481766777,
