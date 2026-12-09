@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-12-09T12:44:07Z",
+ "generated_at": "2026-12-09T15:30:22Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 175,
+ "count": 176,
  "alerts": [
+  {
+   "title": "Green earthquake (Magnitude 5.9M, Depth:10km) in Western Indian-Antarctic Ridge 09/12/2026 14:49 UTC, [unknown].",
+   "event": "Earthquake",
+   "severity": "GREEN",
+   "area": "Western Indian-Antarctic Ridge",
+   "onset": "Wed, 09 Dec 2026 15:07:33 GMT",
+   "expires": null,
+   "lat": -48.8764,
+   "lng": 123.7123,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "EQ"
+  },
   {
    "title": "Green forest fire notification in Australia",
    "event": "Wildfire",
