@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T05:52:25Z",
+ "generated_at": "2026-12-10T09:39:10Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 146,
  "alerts": [
@@ -1791,8 +1791,8 @@
    "area": "Indonesia",
    "onset": "Thu, 29 Oct 2026 09:29:04 GMT",
    "expires": null,
-   "lat": -8.7892855,
-   "lng": 117.146169,
+   "lat": 0.9043104,
+   "lng": 100.4573683,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
