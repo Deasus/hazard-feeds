@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:55:24Z",
+ "generated_at": "2026-12-10T12:10:25Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 153,
  "alerts": [
@@ -1817,8 +1817,8 @@
    "area": "Ecuador",
    "onset": "Thu, 17 Sep 2026 10:54:34 GMT",
    "expires": null,
-   "lat": -1.1944701,
-   "lng": -80.2631268,
+   "lat": -0.126866,
+   "lng": -78.466359,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
