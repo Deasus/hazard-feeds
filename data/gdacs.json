@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T19:25:41Z",
+ "generated_at": "2026-12-11T20:11:15Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 192,
+ "count": 194,
  "alerts": [
   {
    "title": "Green forest fire notification in Australia",
@@ -10,8 +10,8 @@
    "area": "Australia",
    "onset": "Fri, 11 Dec 2026 09:40:37 GMT",
    "expires": null,
-   "lat": -19.949209342842973,
-   "lng": 138.4058463716343,
+   "lat": -19.94885495254454,
+   "lng": 138.40722662156244,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -43,27 +43,27 @@
    "_evCode": "EQ"
   },
   {
-   "title": "Green forest fire notification in Botswana",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Botswana",
-   "onset": "Fri, 11 Dec 2026 16:01:46 GMT",
-   "expires": null,
-   "lat": -21.554516910407074,
-   "lng": 26.54974921537938,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in Australia",
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Australia",
    "onset": "Wed, 09 Dec 2026 12:00:59 GMT",
    "expires": null,
-   "lat": -24.6057791915162,
-   "lng": 138.159696655482,
+   "lat": -24.606224326096335,
+   "lng": 138.1593010217095,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Central African Republic",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Central African Republic",
+   "onset": "Fri, 11 Dec 2026 20:03:22 GMT",
+   "expires": null,
+   "lat": 9.139877540149842,
+   "lng": 22.467318628046463,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -75,8 +75,21 @@
    "area": "South Sudan",
    "onset": "Fri, 11 Dec 2026 16:02:00 GMT",
    "expires": null,
-   "lat": 6.119221419396026,
-   "lng": 29.025434365971105,
+   "lat": 6.119348836644472,
+   "lng": 29.02694331890713,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Botswana",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Botswana",
+   "onset": "Fri, 11 Dec 2026 16:01:46 GMT",
+   "expires": null,
+   "lat": -21.547833634082092,
+   "lng": 26.547177653714513,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -121,32 +134,6 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Central African Republic",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Central African Republic",
-   "onset": "Fri, 11 Dec 2026 16:04:08 GMT",
-   "expires": null,
-   "lat": 8.98037927712846,
-   "lng": 22.324776541262196,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in South Sudan",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "South Sudan",
-   "onset": "Fri, 11 Dec 2026 16:03:16 GMT",
-   "expires": null,
-   "lat": 7.510639986697794,
-   "lng": 25.844526880678423,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in South Sudan",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -179,8 +166,8 @@
    "area": "Benin",
    "onset": "Fri, 11 Dec 2026 16:03:31 GMT",
    "expires": null,
-   "lat": 11.940863394404493,
-   "lng": 2.80753177400366,
+   "lat": 11.932581759498671,
+   "lng": 2.807807749040083,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -192,8 +179,8 @@
    "area": "Nigeria",
    "onset": "Fri, 11 Dec 2026 16:02:41 GMT",
    "expires": null,
-   "lat": 8.562819388700614,
-   "lng": 5.4458198075648525,
+   "lat": 8.565001665323326,
+   "lng": 5.447871833690339,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -212,6 +199,19 @@
    "_evCode": "WF"
   },
   {
+   "title": "Green forest fire notification in Central African Republic",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Central African Republic",
+   "onset": "Fri, 11 Dec 2026 16:04:08 GMT",
+   "expires": null,
+   "lat": 8.98229371320692,
+   "lng": 22.32486222821187,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in Australia",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -220,6 +220,19 @@
    "expires": null,
    "lat": -23.70434345637023,
    "lng": 133.11657931590764,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in South Sudan",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "South Sudan",
+   "onset": "Fri, 11 Dec 2026 16:03:16 GMT",
+   "expires": null,
+   "lat": 7.510582796290159,
+   "lng": 25.846112039959333,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -238,14 +251,14 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Australia",
+   "title": "Green forest fire notification in Ethiopia, South Sudan",
    "event": "Wildfire",
    "severity": "GREEN",
-   "area": "Australia",
-   "onset": "Wed, 09 Dec 2026 12:01:33 GMT",
+   "area": "Ethiopia, South Sudan",
+   "onset": "Fri, 11 Dec 2026 20:05:00 GMT",
    "expires": null,
-   "lat": -24.716999389089914,
-   "lng": 138.21776237350684,
+   "lat": 8.308473555204705,
+   "lng": 33.01759997285884,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -255,7 +268,20 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Australia",
-   "onset": "Fri, 11 Dec 2026 16:02:56 GMT",
+   "onset": "Wed, 09 Dec 2026 12:01:33 GMT",
+   "expires": null,
+   "lat": -24.719193434667893,
+   "lng": 138.21600021866573,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Fri, 11 Dec 2026 20:03:49 GMT",
    "expires": null,
    "lat": -30.0853848206319,
    "lng": 126.4266765362083,
