@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:26:16Z",
+ "generated_at": "2026-12-11T20:41:22Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 201,
  "alerts": [
@@ -2285,8 +2285,8 @@
    "area": "Australia",
    "onset": "Tue, 08 Dec 2026 17:08:52 GMT",
    "expires": null,
-   "lat": -18.621771942407893,
-   "lng": 145.52643607483552,
+   "lat": -18.621783929032453,
+   "lng": 145.52644817407946,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
