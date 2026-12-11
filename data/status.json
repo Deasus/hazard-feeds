@@ -2,24 +2,24 @@
  "feeds": {
   "gdacs": {
    "upstream": "https://www.gdacs.org/xml/rss.xml",
-   "last_attempt": "2026-12-11T10:36:39Z",
+   "last_attempt": "2026-12-11T10:51:44Z",
    "ok": true,
    "count": 179,
-   "last_success": "2026-12-11T10:36:39Z",
+   "last_success": "2026-12-11T10:51:44Z",
    "error": null,
-   "last_change": "2026-12-11T10:36:39Z",
+   "last_change": "2026-12-11T10:51:44Z",
    "last_failure": "2026-12-09T13:14:20Z"
   },
   "volcano": {
    "upstream": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=VO&alertlevel=green;orange;red",
-   "last_attempt": "2026-12-11T10:36:39Z",
-   "ok": false,
+   "last_attempt": "2026-12-11T10:51:44Z",
+   "ok": true,
    "count": 22,
-   "last_success": "2026-12-11T10:06:25Z",
-   "error": "RuntimeError: fetch failed after 3 attempts: HTTP Error 503: Service Unavailable",
+   "last_success": "2026-12-11T10:51:44Z",
+   "error": null,
    "last_change": "2026-12-06T22:44:56Z",
-   "last_failure": "2026-12-11T10:36:39Z"
+   "last_failure": "2026-12-11T10:21:38Z"
   }
  },
- "generated_at": "2026-12-11T10:36:39Z"
+ "generated_at": "2026-12-11T10:51:44Z"
 }
