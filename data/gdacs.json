@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:53:09Z",
+ "generated_at": "2026-12-11T15:08:45Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 192,
  "alerts": [
@@ -2320,14 +2320,14 @@
   {
    "title": "Green flood alert in Ecuador",
    "event": "Flood",
-   "severity": "GREEN",
+   "severity": "ORANGE",
    "area": "Ecuador",
    "onset": "Thu, 17 Sep 2026 10:54:34 GMT",
    "expires": null,
    "lat": -1.4941273,
    "lng": -79.5542485,
    "source": "GDACS",
-   "_gdacsLevel": "GREEN",
+   "_gdacsLevel": "ORANGE",
    "_evCode": "FL"
   },
   {
