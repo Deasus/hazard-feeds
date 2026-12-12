@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:06:47Z",
+ "generated_at": "2026-12-12T20:21:53Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 192,
  "alerts": [
@@ -10,8 +10,8 @@
    "area": "Cook Islands",
    "onset": "Fri, 11 Dec 2026 20:21:00 GMT",
    "expires": null,
-   "lat": -7.8,
-   "lng": -170.3,
+   "lat": -7.9,
+   "lng": -168.9,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "TC"
@@ -101,8 +101,8 @@
    "area": "South Sudan",
    "onset": "Fri, 11 Dec 2026 16:02:00 GMT",
    "expires": null,
-   "lat": 6.118154476417669,
-   "lng": 29.024929135050527,
+   "lat": 6.11854812435593,
+   "lng": 29.02574569427153,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -140,8 +140,8 @@
    "area": "South Africa",
    "onset": "Sat, 12 Dec 2026 12:08:15 GMT",
    "expires": null,
-   "lat": -33.90938856742338,
-   "lng": 19.31595515588871,
+   "lat": -33.90684296849239,
+   "lng": 19.316886590485925,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -153,8 +153,8 @@
    "area": "South Sudan, Central African Republic",
    "onset": "Sat, 12 Dec 2026 16:08:46 GMT",
    "expires": null,
-   "lat": 6.541898265052988,
-   "lng": 26.399554205410183,
+   "lat": 6.542153809706628,
+   "lng": 26.39933336996949,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -166,8 +166,8 @@
    "area": "Central African Republic",
    "onset": "Sat, 12 Dec 2026 00:03:30 GMT",
    "expires": null,
-   "lat": 9.140636904154482,
-   "lng": 22.466245979880455,
+   "lat": 9.141434715044099,
+   "lng": 22.464871323774513,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -179,8 +179,8 @@
    "area": "Australia",
    "onset": "Sat, 12 Dec 2026 00:04:03 GMT",
    "expires": null,
-   "lat": -21.874000416207103,
-   "lng": 141.50502803812026,
+   "lat": -21.87367107422211,
+   "lng": 141.50429833905395,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -281,7 +281,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Australia",
-   "onset": "Sat, 12 Dec 2026 16:15:28 GMT",
+   "onset": "Sat, 12 Dec 2026 20:14:58 GMT",
    "expires": null,
    "lat": -30.0853848206319,
    "lng": 126.4266765362083,
