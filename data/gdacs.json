@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-12T10:17:15Z",
+ "generated_at": "2026-12-12T12:18:23Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 186,
+ "count": 187,
  "alerts": [
   {
    "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 478 .",
@@ -21,10 +21,23 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Australia",
+   "onset": "Sat, 12 Dec 2026 12:02:12 GMT",
+   "expires": null,
+   "lat": -20.40158514529273,
+   "lng": 135.94526561521192,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
    "onset": "Sat, 12 Dec 2026 08:03:08 GMT",
    "expires": null,
-   "lat": -21.888891349784526,
-   "lng": 146.26680716878033,
+   "lat": -21.88981577152123,
+   "lng": 146.2674915222577,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -114,8 +127,8 @@
    "area": "Australia",
    "onset": "Wed, 09 Dec 2026 12:00:59 GMT",
    "expires": null,
-   "lat": -24.606224326096335,
-   "lng": 138.1593010217095,
+   "lat": -24.6078543897091,
+   "lng": 138.15668626098773,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -125,23 +138,10 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Africa",
-   "onset": "Sat, 12 Dec 2026 08:04:24 GMT",
+   "onset": "Sat, 12 Dec 2026 12:08:15 GMT",
    "expires": null,
    "lat": -33.91075914255862,
    "lng": 19.31560130535168,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in Australia",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Australia",
-   "onset": "Sat, 12 Dec 2026 00:04:03 GMT",
-   "expires": null,
-   "lat": -21.870042958417983,
-   "lng": 141.507181386978,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -155,6 +155,19 @@
    "expires": null,
    "lat": 9.140051126847544,
    "lng": 22.466733098341155,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Sat, 12 Dec 2026 00:04:03 GMT",
+   "expires": null,
+   "lat": -21.874000416207103,
+   "lng": 141.50502803812026,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -179,8 +192,8 @@
    "area": "Australia",
    "onset": "Wed, 09 Dec 2026 12:01:33 GMT",
    "expires": null,
-   "lat": -24.719836051797515,
-   "lng": 138.21584430339345,
+   "lat": -24.72799663189747,
+   "lng": 138.21391964704287,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -303,11 +316,11 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Ethiopia, South Sudan",
+   "title": "Green forest fire notification in South Sudan, Ethiopia",
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Ethiopia, South Sudan",
-   "onset": "Sat, 12 Dec 2026 08:07:26 GMT",
+   "onset": "Sat, 12 Dec 2026 12:11:22 GMT",
    "expires": null,
    "lat": 8.308473555204705,
    "lng": 33.01759997285884,
