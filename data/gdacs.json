@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-12T21:22:20Z",
+ "generated_at": "2026-12-12T21:37:26Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 200,
  "alerts": [
   {
-   "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 478 .",
+   "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
    "event": "Tropical Cyclone",
    "severity": "GREEN",
    "area": "Cook Islands",
@@ -2071,27 +2071,14 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in South Sudan",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "South Sudan",
-   "onset": "Fri, 11 Dec 2026 12:34:16 GMT",
-   "expires": null,
-   "lat": 9.23843023171616,
-   "lng": 33.30820943680935,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in Central African Republic, South Sudan, Sudan",
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Central African Republic, South Sudan, Sudan",
    "onset": "Sun, 06 Dec 2026 16:12:39 GMT",
    "expires": null,
-   "lat": 8.538157473831518,
-   "lng": 23.93426272835305,
+   "lat": 8.539433718803839,
+   "lng": 23.934993647083708,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2103,8 +2090,8 @@
    "area": "South Sudan, Central African Republic",
    "onset": "Sun, 06 Dec 2026 12:07:17 GMT",
    "expires": null,
-   "lat": 7.55003847320872,
-   "lng": 25.690031766045042,
+   "lat": 7.54884241631859,
+   "lng": 25.690537215722866,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2129,8 +2116,21 @@
    "area": "Ghana",
    "onset": "Fri, 11 Dec 2026 16:20:26 GMT",
    "expires": null,
-   "lat": 9.381163959847068,
-   "lng": -1.7835916966191794,
+   "lat": 9.382673618297767,
+   "lng": -1.7785932521217294,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in South Sudan",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "South Sudan",
+   "onset": "Fri, 11 Dec 2026 12:34:16 GMT",
+   "expires": null,
+   "lat": 9.238431451675854,
+   "lng": 33.308208871911674,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2153,7 +2153,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Australia",
-   "onset": "Sat, 12 Dec 2026 18:02:57 GMT",
+   "onset": "Sat, 12 Dec 2026 21:29:18 GMT",
    "expires": null,
    "lat": -19.801734293979088,
    "lng": 139.00759067010583,
