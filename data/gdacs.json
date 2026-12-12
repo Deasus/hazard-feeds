@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T13:03:35Z",
+ "generated_at": "2026-12-12T13:18:40Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 188,
  "alerts": [
@@ -1739,8 +1739,8 @@
    "area": "India",
    "onset": "Fri, 11 Dec 2026 12:33:27 GMT",
    "expires": null,
-   "lat": 25.07595629114352,
-   "lng": 83.9115602185629,
+   "lat": 25.076202915232745,
+   "lng": 83.91146359163378,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
