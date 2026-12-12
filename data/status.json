@@ -2,24 +2,24 @@
  "feeds": {
   "gdacs": {
    "upstream": "https://www.gdacs.org/xml/rss.xml",
-   "last_attempt": "2026-12-12T11:48:01Z",
+   "last_attempt": "2026-12-12T12:03:08Z",
    "ok": true,
    "count": 186,
-   "last_success": "2026-12-12T11:48:01Z",
+   "last_success": "2026-12-12T12:03:08Z",
    "error": null,
    "last_change": "2026-12-12T10:17:15Z",
    "last_failure": "2026-12-09T13:14:20Z"
   },
   "volcano": {
    "upstream": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=VO&alertlevel=green;orange;red",
-   "last_attempt": "2026-12-12T11:48:01Z",
-   "ok": true,
+   "last_attempt": "2026-12-12T12:03:08Z",
+   "ok": false,
    "count": 22,
-   "last_success": "2026-12-12T11:48:01Z",
-   "error": null,
+   "last_success": "2026-12-12T11:32:55Z",
+   "error": "RuntimeError: fetch failed after 3 attempts: HTTP Error 400: Bad Request",
    "last_change": "2026-12-06T22:44:56Z",
-   "last_failure": "2026-12-11T10:21:38Z"
+   "last_failure": "2026-12-12T12:03:08Z"
   }
  },
- "generated_at": "2026-12-12T11:48:01Z"
+ "generated_at": "2026-12-12T12:03:08Z"
 }
