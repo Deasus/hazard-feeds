@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:43:11Z",
+ "generated_at": "2026-12-12T01:28:27Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 183,
  "alerts": [
@@ -654,19 +654,6 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Cameroon",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Cameroon",
-   "onset": "Tue, 08 Dec 2026 08:02:20 GMT",
-   "expires": null,
-   "lat": 8.060543786785324,
-   "lng": 12.708951192430726,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in Central African Republic",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -701,6 +688,19 @@
    "expires": null,
    "lat": 8.001655644031894,
    "lng": 6.23311214735347,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Cameroon",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Cameroon",
+   "onset": "Tue, 08 Dec 2026 08:02:20 GMT",
+   "expires": null,
+   "lat": 8.060543786785324,
+   "lng": 12.708951192430726,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1453,8 +1453,8 @@
    "area": "Global",
    "onset": "Fri, 04 Dec 2026 08:05:09 GMT",
    "expires": null,
-   "lat": -10.77,
-   "lng": 74.3,
+   "lat": -11.42,
+   "lng": 73.22,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "TC"
