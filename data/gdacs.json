@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:51:37Z",
+ "generated_at": "2026-12-12T20:06:47Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 192,
  "alerts": [
@@ -23,8 +23,8 @@
    "area": "Australia",
    "onset": "Sat, 12 Dec 2026 08:03:08 GMT",
    "expires": null,
-   "lat": -21.88981577152123,
-   "lng": 146.2674915222577,
+   "lat": -21.882477053326777,
+   "lng": 146.2698992794574,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -34,7 +34,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Australia",
-   "onset": "Sat, 12 Dec 2026 16:01:00 GMT",
+   "onset": "Sat, 12 Dec 2026 20:02:17 GMT",
    "expires": null,
    "lat": -20.40158514529273,
    "lng": 135.94526561521192,
@@ -62,8 +62,8 @@
    "area": "Australia",
    "onset": "Fri, 11 Dec 2026 12:00:44 GMT",
    "expires": null,
-   "lat": -21.74658099239958,
-   "lng": 124.76251975647602,
+   "lat": -21.746586586714706,
+   "lng": 124.7624954812708,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
