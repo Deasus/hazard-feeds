@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T20:17:48Z",
+ "generated_at": "2026-12-13T20:32:53Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 210,
  "alerts": [
@@ -758,6 +758,19 @@
    "_evCode": "WF"
   },
   {
+   "title": "Green forest fire notification in Ghana",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Ghana",
+   "onset": "Fri, 11 Dec 2026 16:05:53 GMT",
+   "expires": null,
+   "lat": 7.934343083072567,
+   "lng": -0.2787645027807878,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in South Sudan",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -836,19 +849,6 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Ghana",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Ghana",
-   "onset": "Fri, 11 Dec 2026 16:05:53 GMT",
-   "expires": null,
-   "lat": 7.93197725622062,
-   "lng": -0.27838007303186946,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in South Sudan",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -857,19 +857,6 @@
    "expires": null,
    "lat": 6.361619680173105,
    "lng": 27.519889693638618,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in Togo, Ghana",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Togo, Ghana",
-   "onset": "Sat, 12 Dec 2026 16:26:26 GMT",
-   "expires": null,
-   "lat": 8.876984855481632,
-   "lng": 0.8135439682123031,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -905,7 +892,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan, Central African Republic",
-   "onset": "Sun, 13 Dec 2026 16:06:02 GMT",
+   "onset": "Sun, 13 Dec 2026 20:23:03 GMT",
    "expires": null,
    "lat": 7.2112877718675525,
    "lng": 26.196156470187812,
@@ -985,8 +972,8 @@
    "area": "South Sudan",
    "onset": "Sat, 12 Dec 2026 20:30:57 GMT",
    "expires": null,
-   "lat": 5.77473309176814,
-   "lng": 29.38131404658009,
+   "lat": 5.775490660978653,
+   "lng": 29.38113491308008,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1026,6 +1013,19 @@
    "expires": null,
    "lat": 6.06548041981503,
    "lng": 29.272196107545827,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Togo, Ghana",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Togo, Ghana",
+   "onset": "Sat, 12 Dec 2026 16:26:26 GMT",
+   "expires": null,
+   "lat": 8.876820528567173,
+   "lng": 0.8135077695023861,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
