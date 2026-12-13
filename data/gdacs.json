@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-13T07:27:00Z",
+ "generated_at": "2026-12-13T08:12:26Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 191,
+ "count": 192,
  "alerts": [
   {
    "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
@@ -17,11 +17,24 @@
    "_evCode": "TC"
   },
   {
+   "title": "Green forest fire notification in South Africa",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "South Africa",
+   "onset": "Sun, 13 Dec 2026 08:00:10 GMT",
+   "expires": null,
+   "lat": -33.99746691770869,
+   "lng": 19.426119196603537,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in Australia",
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Australia",
-   "onset": "Sun, 13 Dec 2026 00:01:56 GMT",
+   "onset": "Sun, 13 Dec 2026 08:01:15 GMT",
    "expires": null,
    "lat": -20.40158514529273,
    "lng": 135.94526561521192,
@@ -88,8 +101,8 @@
    "area": "South Sudan, Central African Republic",
    "onset": "Sat, 12 Dec 2026 20:03:09 GMT",
    "expires": null,
-   "lat": 7.747681313723616,
-   "lng": 25.350353881564192,
+   "lat": 7.7472249584976405,
+   "lng": 25.351387246302608,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
