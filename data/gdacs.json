@@ -1,8 +1,34 @@
 {
- "generated_at": "2026-12-14T07:22:46Z",
+ "generated_at": "2026-12-14T07:37:52Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 193,
+ "count": 194,
  "alerts": [
+  {
+   "title": "Green earthquake (Magnitude 5.4M, Depth:10km) in China 13/12/2026 21:13 UTC, 40 thousand in MMI VI.",
+   "event": "Earthquake",
+   "severity": "GREEN",
+   "area": "China",
+   "onset": "Sun, 13 Dec 2026 21:29:15 GMT",
+   "expires": null,
+   "lat": 35.8443,
+   "lng": 105.3684,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "EQ"
+  },
+  {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Mon, 14 Dec 2026 00:02:17 GMT",
+   "expires": null,
+   "lat": -28.51852487976464,
+   "lng": 139.6921128571393,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
   {
    "title": "Green forest fire notification in Australia",
    "event": "Wildfire",
@@ -38,19 +64,6 @@
    "expires": null,
    "lat": 7.473439426483601,
    "lng": 25.338305314356845,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in Australia",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Australia",
-   "onset": "Mon, 14 Dec 2026 00:02:17 GMT",
-   "expires": null,
-   "lat": -28.51852487976464,
-   "lng": 139.6921128571393,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
