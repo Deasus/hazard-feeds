@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-14T21:29:23Z",
+ "generated_at": "2026-12-14T21:44:22Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 214,
+ "count": 215,
  "alerts": [
   {
    "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Russia 14/12/2026 10:08 UTC, 3 thousand in MMI>=IV.",
@@ -2142,8 +2142,8 @@
    "area": "South Sudan",
    "onset": "Fri, 11 Dec 2026 16:17:46 GMT",
    "expires": null,
-   "lat": 6.885556437078558,
-   "lng": 26.96551525413981,
+   "lat": 6.885668620316122,
+   "lng": 26.966374893993628,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2391,6 +2391,19 @@
    "expires": null,
    "lat": 25.08473101433326,
    "lng": 83.9169957642669,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Benin, Burkina Faso",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Benin, Burkina Faso",
+   "onset": "Mon, 14 Dec 2026 21:29:37 GMT",
+   "expires": null,
+   "lat": 11.153991568994602,
+   "lng": 1.3505908533125726,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
