@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:58:58Z",
+ "generated_at": "2026-12-14T21:14:05Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 211,
  "alerts": [
@@ -1466,8 +1466,8 @@
    "area": "Côte d'Ivoire",
    "onset": "Fri, 11 Dec 2026 16:10:28 GMT",
    "expires": null,
-   "lat": 9.405709610534933,
-   "lng": -3.8570351869535324,
+   "lat": 9.37835387674612,
+   "lng": -3.8510332689193776,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1479,8 +1479,8 @@
    "area": "South Sudan",
    "onset": "Sat, 12 Dec 2026 00:12:48 GMT",
    "expires": null,
-   "lat": 7.256620343243509,
-   "lng": 33.68223368010183,
+   "lat": 7.256461791997062,
+   "lng": 33.68202939793964,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1492,8 +1492,8 @@
    "area": "South Sudan",
    "onset": "Wed, 09 Dec 2026 00:13:08 GMT",
    "expires": null,
-   "lat": 6.908442204457295,
-   "lng": 27.10576971358724,
+   "lat": 6.934677326070116,
+   "lng": 27.103162345308732,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1505,8 +1505,8 @@
    "area": "Benin, Burkina Faso",
    "onset": "Wed, 09 Dec 2026 00:12:58 GMT",
    "expires": null,
-   "lat": 10.971104090817953,
-   "lng": 1.364816155024776,
+   "lat": 10.974143539519098,
+   "lng": 1.3607891937636905,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1531,8 +1531,8 @@
    "area": "South Sudan",
    "onset": "Sun, 13 Dec 2026 12:47:32 GMT",
    "expires": null,
-   "lat": 7.866328684920846,
-   "lng": 29.880623771989615,
+   "lat": 7.866396358945112,
+   "lng": 29.880598167908065,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1622,8 +1622,8 @@
    "area": "Ghana",
    "onset": "Sun, 13 Dec 2026 16:12:39 GMT",
    "expires": null,
-   "lat": 8.830751868441087,
-   "lng": -1.3264123407532997,
+   "lat": 8.829230686830865,
+   "lng": -1.3232549141673269,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1802,7 +1802,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan",
-   "onset": "Mon, 14 Dec 2026 16:56:34 GMT",
+   "onset": "Mon, 14 Dec 2026 20:57:01 GMT",
    "expires": null,
    "lat": 6.150172370732303,
    "lng": 28.09847053725327,
