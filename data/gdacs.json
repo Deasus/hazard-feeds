@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-14T01:04:54Z",
+ "generated_at": "2026-12-14T01:20:00Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 191,
+ "count": 193,
  "alerts": [
   {
    "title": "Green forest fire notification in Australia",
@@ -1830,11 +1830,37 @@
    "area": "Global",
    "onset": "Fri, 04 Dec 2026 08:05:09 GMT",
    "expires": null,
-   "lat": -14.6,
-   "lng": 67.83,
+   "lat": -15.27,
+   "lng": 67.67,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "TC"
+  },
+  {
+   "title": "Green forest fire notification in Brazil",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Brazil",
+   "onset": "Mon, 14 Dec 2026 01:03:07 GMT",
+   "expires": null,
+   "lat": -0.6439467144690343,
+   "lng": -51.73391621983011,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Mon, 14 Dec 2026 01:08:07 GMT",
+   "expires": null,
+   "lat": -18.736499192426344,
+   "lng": 143.8710968912429,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
   },
   {
    "title": "Green forest fire notification in South Sudan",
@@ -1869,8 +1895,8 @@
    "area": "Australia",
    "onset": "Wed, 09 Dec 2026 09:06:44 GMT",
    "expires": null,
-   "lat": -17.833415521676738,
-   "lng": 144.69575995406203,
+   "lat": -17.833393057142676,
+   "lng": 144.69576222835352,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1882,8 +1908,8 @@
    "area": "Australia",
    "onset": "Tue, 08 Dec 2026 16:19:20 GMT",
    "expires": null,
-   "lat": -19.928839694100738,
-   "lng": 143.65600073252637,
+   "lat": -19.928220707714864,
+   "lng": 143.654773508774,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1934,8 +1960,8 @@
    "area": "Australia",
    "onset": "Wed, 09 Dec 2026 12:11:28 GMT",
    "expires": null,
-   "lat": -42.46690730698542,
-   "lng": 147.8532787882673,
+   "lat": -42.4677355620074,
+   "lng": 147.8527410156608,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
