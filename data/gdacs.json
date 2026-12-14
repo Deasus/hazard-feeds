@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:45:03Z",
+ "generated_at": "2026-12-14T23:00:14Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 215,
  "alerts": [
@@ -134,14 +134,14 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 371 .",
+   "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
    "event": "Tropical Cyclone",
    "severity": "GREEN",
    "area": "Cook Islands",
    "onset": "Fri, 11 Dec 2026 20:21:00 GMT",
    "expires": null,
-   "lat": -10.5,
-   "lng": -165.4,
+   "lat": -10.9,
+   "lng": -165.5,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "TC"
