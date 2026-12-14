@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:42:30Z",
+ "generated_at": "2026-12-14T17:57:38Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 202,
  "alerts": [
@@ -2240,14 +2240,27 @@
    "_evCode": "WF"
   },
   {
+   "title": "Green forest fire notification in South Sudan, Central African Republic",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "South Sudan, Central African Republic",
+   "onset": "Sun, 13 Dec 2026 16:22:56 GMT",
+   "expires": null,
+   "lat": 7.593142320947934,
+   "lng": 25.508340759331723,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in Central African Republic, South Sudan, Sudan",
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Central African Republic, South Sudan, Sudan",
    "onset": "Sun, 06 Dec 2026 16:12:39 GMT",
    "expires": null,
-   "lat": 8.542883245848273,
-   "lng": 23.93694235743831,
+   "lat": 8.544731725640512,
+   "lng": 23.938227771894375,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2259,21 +2272,8 @@
    "area": "South Sudan, Central African Republic",
    "onset": "Sun, 06 Dec 2026 12:07:17 GMT",
    "expires": null,
-   "lat": 7.505442114412376,
-   "lng": 25.69034664596678,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in South Sudan, Central African Republic",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "South Sudan, Central African Republic",
-   "onset": "Sun, 13 Dec 2026 16:22:56 GMT",
-   "expires": null,
-   "lat": 7.5924819801581505,
-   "lng": 25.507061198843772,
+   "lat": 7.481906177899473,
+   "lng": 25.6866326852461,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2374,7 +2374,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan",
-   "onset": "Mon, 14 Dec 2026 13:52:40 GMT",
+   "onset": "Mon, 14 Dec 2026 17:51:25 GMT",
    "expires": null,
    "lat": 6.482066607685612,
    "lng": 27.619833362208478,
@@ -2413,7 +2413,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Ghana",
-   "onset": "Mon, 14 Dec 2026 13:43:45 GMT",
+   "onset": "Mon, 14 Dec 2026 17:48:06 GMT",
    "expires": null,
    "lat": 9.412622999801764,
    "lng": -1.7593281314366296,
