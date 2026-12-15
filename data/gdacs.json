@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:08:28Z",
+ "generated_at": "2026-12-15T17:23:36Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 204,
  "alerts": [
@@ -1906,7 +1906,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "India",
-   "onset": "Tue, 15 Dec 2026 13:19:10 GMT",
+   "onset": "Tue, 15 Dec 2026 17:08:52 GMT",
    "expires": null,
    "lat": 25.158566059956136,
    "lng": 84.03174308286984,
@@ -2025,8 +2025,8 @@
    "area": "South Sudan",
    "onset": "Tue, 08 Dec 2026 16:14:49 GMT",
    "expires": null,
-   "lat": 6.786744996273715,
-   "lng": 26.949119575577733,
+   "lat": 6.78695571310885,
+   "lng": 26.949381499651516,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
