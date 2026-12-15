@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:01:03Z",
+ "generated_at": "2026-12-15T01:16:11Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 185,
  "alerts": [
@@ -1336,8 +1336,8 @@
    "area": "Australia",
    "onset": "Mon, 14 Dec 2026 21:11:31 GMT",
    "expires": null,
-   "lat": -12.27689186407565,
-   "lng": 142.83273938399932,
+   "lat": -12.276904896268093,
+   "lng": 142.8327273231775,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1726,8 +1726,8 @@
    "area": "Australia",
    "onset": "Sun, 13 Dec 2026 08:53:57 GMT",
    "expires": null,
-   "lat": -16.581487103350785,
-   "lng": 134.67114461502953,
+   "lat": -16.58029203699717,
+   "lng": 134.6705368050799,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1804,8 +1804,8 @@
    "area": "Australia",
    "onset": "Sun, 06 Dec 2026 00:02:51 GMT",
    "expires": null,
-   "lat": -17.491332461874457,
-   "lng": 144.2491697225332,
+   "lat": -17.49148676262057,
+   "lng": 144.24904489180855,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1830,8 +1830,8 @@
    "area": "Global",
    "onset": "Fri, 04 Dec 2026 08:05:09 GMT",
    "expires": null,
-   "lat": -17.86,
-   "lng": 67.37,
+   "lat": -18.94,
+   "lng": 67.46,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "TC"
@@ -1841,7 +1841,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Australia",
-   "onset": "Mon, 14 Dec 2026 21:24:31 GMT",
+   "onset": "Tue, 15 Dec 2026 01:12:10 GMT",
    "expires": null,
    "lat": -19.579805063397558,
    "lng": 146.61958678031095,
@@ -1856,8 +1856,8 @@
    "area": "Brazil",
    "onset": "Mon, 14 Dec 2026 08:29:33 GMT",
    "expires": null,
-   "lat": -0.6444361504618429,
-   "lng": -51.73282594476566,
+   "lat": -0.6446689580866608,
+   "lng": -51.730523347590804,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1869,8 +1869,8 @@
    "area": "Australia",
    "onset": "Mon, 14 Dec 2026 01:08:07 GMT",
    "expires": null,
-   "lat": -18.73644033109467,
-   "lng": 143.86781974395865,
+   "lat": -18.736357031469424,
+   "lng": 143.8677649237282,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
