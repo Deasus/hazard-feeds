@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:16:11Z",
+ "generated_at": "2026-12-15T01:31:17Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 185,
  "alerts": [
@@ -1882,8 +1882,8 @@
    "area": "Australia",
    "onset": "Tue, 08 Dec 2026 16:19:20 GMT",
    "expires": null,
-   "lat": -19.926246706358334,
-   "lng": 143.6559016614513,
+   "lat": -19.926248931236174,
+   "lng": 143.65594499461713,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2062,7 +2062,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Benin, Burkina Faso",
-   "onset": "Mon, 14 Dec 2026 21:29:37 GMT",
+   "onset": "Tue, 15 Dec 2026 01:21:50 GMT",
    "expires": null,
    "lat": 11.153991568994602,
    "lng": 1.3505908533125726,
