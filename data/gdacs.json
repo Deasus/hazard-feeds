@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:23:36Z",
+ "generated_at": "2026-12-15T17:38:44Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 204,
  "alerts": [
@@ -2129,8 +2129,21 @@
    "area": "South Sudan",
    "onset": "Fri, 11 Dec 2026 16:17:46 GMT",
    "expires": null,
-   "lat": 6.886495250621245,
-   "lng": 26.966844182684166,
+   "lat": 6.893544398863112,
+   "lng": 26.973556560648287,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in South Sudan",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "South Sudan",
+   "onset": "Fri, 11 Dec 2026 16:15:44 GMT",
+   "expires": null,
+   "lat": 5.95301978070267,
+   "lng": 28.493762572963664,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2235,19 +2248,6 @@
    "expires": null,
    "lat": 7.865962572619411,
    "lng": 24.803344640619766,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in South Sudan",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "South Sudan",
-   "onset": "Fri, 11 Dec 2026 16:15:44 GMT",
-   "expires": null,
-   "lat": 5.952917871762389,
-   "lng": 28.493792994257237,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
