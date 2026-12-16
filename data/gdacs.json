@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T22:19:33Z",
+ "generated_at": "2026-12-16T22:34:40Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 241,
  "alerts": [
@@ -2805,8 +2805,8 @@
    "area": "Benin, Burkina Faso",
    "onset": "Tue, 15 Dec 2026 05:43:55 GMT",
    "expires": null,
-   "lat": 11.158487811242443,
-   "lng": 1.352763279789344,
+   "lat": 11.159365408431436,
+   "lng": 1.3531934871709617,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2818,8 +2818,8 @@
    "area": "Australia",
    "onset": "Tue, 15 Dec 2026 21:28:20 GMT",
    "expires": null,
-   "lat": -17.520420599825382,
-   "lng": 145.1639344205361,
+   "lat": -17.518748067167394,
+   "lng": 145.16343126624773,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2829,7 +2829,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "India",
-   "onset": "Wed, 16 Dec 2026 17:56:06 GMT",
+   "onset": "Wed, 16 Dec 2026 22:25:07 GMT",
    "expires": null,
    "lat": 25.12854900607778,
    "lng": 83.80178502286964,
@@ -2896,8 +2896,8 @@
    "area": "Central African Republic, South Sudan, Sudan",
    "onset": "Sun, 06 Dec 2026 16:12:39 GMT",
    "expires": null,
-   "lat": 8.54770861025788,
-   "lng": 23.940960764683794,
+   "lat": 8.54895527639236,
+   "lng": 23.94195116836557,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
