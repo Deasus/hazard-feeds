@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T17:46:52Z",
+ "generated_at": "2026-12-16T18:32:17Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 215,
+ "count": 216,
  "alerts": [
   {
    "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
@@ -125,19 +125,6 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Central African Republic",
-   "onset": "Tue, 15 Dec 2026 04:03:37 GMT",
-   "expires": null,
-   "lat": 6.977447507431105,
-   "lng": 24.127998961023213,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in Central African Republic",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Central African Republic",
    "onset": "Wed, 16 Dec 2026 16:03:27 GMT",
    "expires": null,
    "lat": 7.736624914418009,
@@ -181,6 +168,19 @@
    "expires": null,
    "lat": 8.9336939669499,
    "lng": -3.5226986802074416,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Central African Republic",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Central African Republic",
+   "onset": "Tue, 15 Dec 2026 04:03:37 GMT",
+   "expires": null,
+   "lat": 6.977447507431105,
+   "lng": 24.127998961023213,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2495,6 +2495,19 @@
    "expires": null,
    "lat": -17.520420599825382,
    "lng": 145.1639344205361,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in India",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "India",
+   "onset": "Wed, 16 Dec 2026 17:56:06 GMT",
+   "expires": null,
+   "lat": 25.12854900607778,
+   "lng": 83.80178502286964,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
