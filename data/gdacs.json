@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T08:57:13Z",
+ "generated_at": "2026-12-16T12:13:53Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 212,
+ "count": 215,
  "alerts": [
   {
    "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
@@ -17,11 +17,37 @@
    "_evCode": "EQ"
   },
   {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Wed, 16 Dec 2026 12:00:52 GMT",
+   "expires": null,
+   "lat": -16.117056715905573,
+   "lng": 143.05041018239254,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Wed, 16 Dec 2026 12:01:35 GMT",
+   "expires": null,
+   "lat": -29.810804256090172,
+   "lng": 126.56049953036927,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in South Sudan",
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan",
-   "onset": "Wed, 16 Dec 2026 08:00:33 GMT",
+   "onset": "Wed, 16 Dec 2026 12:02:02 GMT",
    "expires": null,
    "lat": 5.99054979719459,
    "lng": 31.88478049447777,
@@ -60,10 +86,23 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Ethiopia, South Sudan",
-   "onset": "Wed, 16 Dec 2026 08:01:39 GMT",
+   "onset": "Wed, 16 Dec 2026 12:02:13 GMT",
    "expires": null,
    "lat": 7.275127285885038,
    "lng": 34.152735317795184,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Wed, 16 Dec 2026 12:02:41 GMT",
+   "expires": null,
+   "lat": -16.72882278331324,
+   "lng": 144.17310253087447,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -151,7 +190,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Central African Republic",
-   "onset": "Wed, 16 Dec 2026 08:03:02 GMT",
+   "onset": "Wed, 16 Dec 2026 12:04:31 GMT",
    "expires": null,
    "lat": 7.736624914418009,
    "lng": 24.63869349971134,
@@ -166,8 +205,8 @@
    "area": "Australia",
    "onset": "Wed, 16 Dec 2026 08:07:40 GMT",
    "expires": null,
-   "lat": -16.932800035765677,
-   "lng": 144.53372088210742,
+   "lat": -16.930493682544924,
+   "lng": 144.53265173419177,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
