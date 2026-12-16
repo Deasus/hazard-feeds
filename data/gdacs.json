@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-12-16T01:08:42Z",
+ "generated_at": "2026-12-16T01:23:49Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 205,
+ "count": 207,
  "alerts": [
+  {
+   "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
+   "event": "Earthquake",
+   "severity": "GREEN",
+   "area": "Bonin Islands, Japan Region",
+   "onset": "Wed, 16 Dec 2026 01:12:49 GMT",
+   "expires": null,
+   "lat": 27.4429,
+   "lng": 138.9595,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "EQ"
+  },
   {
    "title": "Green forest fire notification in South Sudan",
    "event": "Wildfire",
@@ -1633,10 +1646,23 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Central African Republic, South Sudan",
-   "onset": "Tue, 15 Dec 2026 21:18:38 GMT",
+   "onset": "Wed, 16 Dec 2026 01:14:40 GMT",
    "expires": null,
    "lat": 7.964295316370564,
    "lng": 24.380032013524694,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in South Sudan",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "South Sudan",
+   "onset": "Wed, 16 Dec 2026 01:10:48 GMT",
+   "expires": null,
+   "lat": 6.514125972449885,
+   "lng": 26.98759716010254,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2129,8 +2155,8 @@
    "area": "Global",
    "onset": "Fri, 04 Dec 2026 08:05:09 GMT",
    "expires": null,
-   "lat": -20.93,
-   "lng": 67.94,
+   "lat": -21.58,
+   "lng": 67.65,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "TC"
