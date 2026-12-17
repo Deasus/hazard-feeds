@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17T02:06:28Z",
+ "generated_at": "2026-12-17T02:21:53Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 224,
  "alerts": [
   {
-   "title": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, No people affected in 100km.",
+   "title": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, [unknown].",
    "event": "Earthquake",
    "severity": "GREEN",
    "area": "Rat Islands, Aleutian Islands",
