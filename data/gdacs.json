@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:23:34Z",
+ "generated_at": "2026-12-17T05:38:40Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 231,
  "alerts": [
@@ -2818,8 +2818,8 @@
    "area": "Brazil",
    "onset": "Fri, 09 Oct 2026 06:06:33 GMT",
    "expires": null,
-   "lat": -24.0031216,
-   "lng": -53.148113,
+   "lat": -22.0702705,
+   "lng": -48.4333875,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
@@ -2831,8 +2831,8 @@
    "area": "Ecuador",
    "onset": "Thu, 17 Sep 2026 10:54:34 GMT",
    "expires": null,
-   "lat": -2.1954593,
-   "lng": -80.5669167,
+   "lat": -4.0042008,
+   "lng": -78.9577754,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
