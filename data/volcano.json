@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-12-06T22:44:56Z",
+ "generated_at": "2026-12-17T23:20:17Z",
  "upstream": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=VO&alertlevel=green;orange;red",
- "count": 22,
+ "count": 23,
  "alerts": [
+  {
+   "title": "Eruption Kanlaon (Philippines)",
+   "event": "Volcano",
+   "severity": "GREEN",
+   "area": "Philippines",
+   "onset": "2026-12-13T18:20:00",
+   "expires": null,
+   "lat": 10.412,
+   "lng": 123.132,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "VO"
+  },
   {
    "title": "Eruption Mayon (Philippines)",
    "event": "Volcano",
