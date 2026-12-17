@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:21:53Z",
+ "generated_at": "2026-12-17T02:37:05Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 224,
  "alerts": [
@@ -2233,8 +2233,8 @@
    "area": "Australia",
    "onset": "Fri, 11 Dec 2026 10:16:44 GMT",
    "expires": null,
-   "lat": -19.084414254117668,
-   "lng": 143.13908389254314,
+   "lat": -19.08446124556365,
+   "lng": 143.13915713946622,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2246,8 +2246,8 @@
    "area": "Australia",
    "onset": "Sun, 06 Dec 2026 00:02:51 GMT",
    "expires": null,
-   "lat": -17.497569411022383,
-   "lng": 144.24361965442162,
+   "lat": -17.49788695808,
+   "lng": 144.24311579400816,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2348,7 +2348,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Nigeria",
-   "onset": "Wed, 16 Dec 2026 22:07:41 GMT",
+   "onset": "Thu, 17 Dec 2026 02:16:08 GMT",
    "expires": null,
    "lat": 7.330039053639901,
    "lng": 8.111614617117896,
@@ -2493,8 +2493,8 @@
    "area": "Australia",
    "onset": "Wed, 09 Dec 2026 09:06:44 GMT",
    "expires": null,
-   "lat": -17.840769953103287,
-   "lng": 144.68545399038794,
+   "lat": -17.84081432607768,
+   "lng": 144.68542396836955,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2506,8 +2506,8 @@
    "area": "Australia",
    "onset": "Tue, 08 Dec 2026 16:19:20 GMT",
    "expires": null,
-   "lat": -19.920476481075,
-   "lng": 143.65842817529267,
+   "lat": -19.92018160628784,
+   "lng": 143.65853722820242,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2532,8 +2532,8 @@
    "area": "Brazil",
    "onset": "Mon, 14 Dec 2026 08:29:33 GMT",
    "expires": null,
-   "lat": -0.6463977605401405,
-   "lng": -51.728609120270065,
+   "lat": -0.6466584080700291,
+   "lng": -51.72803325603818,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2545,8 +2545,8 @@
    "area": "Australia",
    "onset": "Mon, 14 Dec 2026 01:08:07 GMT",
    "expires": null,
-   "lat": -18.734636817593074,
-   "lng": 143.83516680352415,
+   "lat": -18.734433303671384,
+   "lng": 143.83375495941473,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
