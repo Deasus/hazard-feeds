@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:35:45Z",
+ "generated_at": "2026-12-17T00:50:58Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 224,
  "alerts": [
@@ -1282,7 +1282,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Central African Republic",
-   "onset": "Wed, 16 Dec 2026 20:57:16 GMT",
+   "onset": "Thu, 17 Dec 2026 00:38:48 GMT",
    "expires": null,
    "lat": 6.596035264975939,
    "lng": 23.89193185425474,
@@ -1401,8 +1401,8 @@
    "area": "Australia",
    "onset": "Tue, 15 Dec 2026 16:17:52 GMT",
    "expires": null,
-   "lat": -18.13263377558982,
-   "lng": 145.5424480619403,
+   "lat": -18.132689267592625,
+   "lng": 145.5419033378737,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1464,7 +1464,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan",
-   "onset": "Wed, 16 Dec 2026 20:56:19 GMT",
+   "onset": "Thu, 17 Dec 2026 00:37:48 GMT",
    "expires": null,
    "lat": 7.142810027703458,
    "lng": 30.418824447373375,
