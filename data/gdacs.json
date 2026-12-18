@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:22:13Z",
+ "generated_at": "2026-12-18T21:37:25Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 287,
  "alerts": [
@@ -2389,8 +2389,8 @@
    "area": "South Sudan",
    "onset": "Fri, 11 Dec 2026 16:06:32 GMT",
    "expires": null,
-   "lat": 6.57302977033365,
-   "lng": 26.85930827362239,
+   "lat": 6.582274809577488,
+   "lng": 26.840918497445326,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2402,8 +2402,8 @@
    "area": "Ghana",
    "onset": "Fri, 11 Dec 2026 16:05:53 GMT",
    "expires": null,
-   "lat": 7.9429886007876025,
-   "lng": -0.2838262373907908,
+   "lat": 7.943346130865092,
+   "lng": -0.2837672140732755,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2443,32 +2443,6 @@
    "expires": null,
    "lat": 6.038332304652337,
    "lng": 29.276544482258466,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in Ghana",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Ghana",
-   "onset": "Fri, 18 Dec 2026 17:18:21 GMT",
-   "expires": null,
-   "lat": 7.809371255068892,
-   "lng": -0.6156056737086135,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in Nigeria",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Nigeria",
-   "onset": "Wed, 16 Dec 2026 16:34:11 GMT",
-   "expires": null,
-   "lat": 8.3547652977033,
-   "lng": 5.402359126707237,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2643,6 +2617,32 @@
    "_evCode": "WF"
   },
   {
+   "title": "Green forest fire notification in Ghana",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Ghana",
+   "onset": "Fri, 18 Dec 2026 17:18:21 GMT",
+   "expires": null,
+   "lat": 7.807502954656388,
+   "lng": -0.6156231591380182,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Nigeria",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Nigeria",
+   "onset": "Wed, 16 Dec 2026 16:34:11 GMT",
+   "expires": null,
+   "lat": 8.355098649122002,
+   "lng": 5.401897831408434,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in Ghana, Togo",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -2662,8 +2662,8 @@
    "area": "Central African Republic, Sudan",
    "onset": "Tue, 15 Dec 2026 00:30:20 GMT",
    "expires": null,
-   "lat": 8.591461978095912,
-   "lng": 23.80395533799162,
+   "lat": 8.59062653905724,
+   "lng": 23.803881952788217,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2701,8 +2701,8 @@
    "area": "South Sudan",
    "onset": "Tue, 15 Dec 2026 21:08:39 GMT",
    "expires": null,
-   "lat": 6.640416573938578,
-   "lng": 27.7082316616047,
+   "lat": 6.640712393906765,
+   "lng": 27.70818075699942,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -3202,19 +3202,6 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Australia",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Australia",
-   "onset": "Sun, 06 Dec 2026 00:02:51 GMT",
-   "expires": null,
-   "lat": -17.50000053726382,
-   "lng": 144.24059697715379,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in South Sudan",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -3223,6 +3210,19 @@
    "expires": null,
    "lat": 6.7926459041839475,
    "lng": 26.979415745809533,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Sun, 06 Dec 2026 00:02:51 GMT",
+   "expires": null,
+   "lat": -17.50000053726382,
+   "lng": 144.24059697715379,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
