@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-12-18T05:24:35Z",
+ "generated_at": "2026-12-18T07:41:51Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 242,
+ "count": 243,
  "alerts": [
+  {
+   "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
+   "event": "Earthquake",
+   "severity": "GREEN",
+   "area": "Indonesia",
+   "onset": "Fri, 18 Dec 2026 07:26:33 GMT",
+   "expires": null,
+   "lat": -9.4871,
+   "lng": 121.3981,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "EQ"
+  },
   {
    "title": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, [unknown].",
    "event": "Earthquake",
@@ -28,6 +41,19 @@
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "EQ"
+  },
+  {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Thu, 17 Dec 2026 16:00:58 GMT",
+   "expires": null,
+   "lat": -29.905766877554278,
+   "lng": 131.34068035385127,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
   },
   {
    "title": "Green forest fire notification in Australia",
@@ -90,19 +116,6 @@
    "expires": null,
    "lat": 8.93159495064522,
    "lng": -3.7695175299326644,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in Australia",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Australia",
-   "onset": "Thu, 17 Dec 2026 16:00:58 GMT",
-   "expires": null,
-   "lat": -29.905766877554278,
-   "lng": 131.34068035385127,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
