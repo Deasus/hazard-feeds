@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T14:16:38Z",
+ "generated_at": "2026-12-18T15:32:39Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 259,
+ "count": 260,
  "alerts": [
   {
    "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 7 thousand in MMI VI.",
@@ -62,8 +62,8 @@
    "area": "Ecuador, Indonesia",
    "onset": "Fri, 18 Dec 2026 11:35:45 GMT",
    "expires": null,
-   "lat": -6.2459838,
-   "lng": 106.9941648,
+   "lat": 2.1923519,
+   "lng": 99.3812201,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
@@ -77,6 +77,19 @@
    "expires": null,
    "lat": -13.0,
    "lng": -75.0,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "FL"
+  },
+  {
+   "title": "Green flood alert in Israel",
+   "event": "Flood",
+   "severity": "GREEN",
+   "area": "Israel",
+   "onset": "Fri, 18 Dec 2026 15:23:01 GMT",
+   "expires": null,
+   "lat": 31.673851,
+   "lng": 34.5752428,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
@@ -3169,8 +3182,8 @@
    "area": "Indonesia",
    "onset": "Thu, 29 Oct 2026 09:29:04 GMT",
    "expires": null,
-   "lat": -1.7069965,
-   "lng": 102.7140041,
+   "lat": -0.5827529,
+   "lng": 100.6133379,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
