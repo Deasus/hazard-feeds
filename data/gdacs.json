@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-12-18T13:15:52Z",
+ "generated_at": "2026-12-18T13:31:00Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 258,
+ "count": 259,
  "alerts": [
+  {
+   "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 7 thousand in MMI VI.",
+   "event": "Earthquake",
+   "severity": "GREEN",
+   "area": "Russia",
+   "onset": "Fri, 18 Dec 2026 13:07:07 GMT",
+   "expires": null,
+   "lat": 44.0264,
+   "lng": 147.6085,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "EQ"
+  },
   {
    "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
    "event": "Earthquake",
