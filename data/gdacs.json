@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T01:06:36Z",
+ "generated_at": "2026-12-18T01:21:41Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 242,
  "alerts": [
@@ -1619,8 +1619,8 @@
    "title": "Green forest fire notification in Uganda, South Sudan",
    "event": "Wildfire",
    "severity": "GREEN",
-   "area": "Uganda, South Sudan",
-   "onset": "Thu, 17 Dec 2026 20:54:37 GMT",
+   "area": "South Sudan, Uganda",
+   "onset": "Fri, 18 Dec 2026 01:06:31 GMT",
    "expires": null,
    "lat": 4.093749734604228,
    "lng": 31.78844048590738,
