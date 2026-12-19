@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:59:02Z",
+ "generated_at": "2026-12-19T18:14:13Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 300,
  "alerts": [
@@ -2896,8 +2896,8 @@
    "area": "South Sudan",
    "onset": "Tue, 15 Dec 2026 21:08:39 GMT",
    "expires": null,
-   "lat": 6.641009462290303,
-   "lng": 27.708535585688036,
+   "lat": 6.641134747485433,
+   "lng": 27.708849255283482,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
