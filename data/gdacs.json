@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T01:25:01Z",
+ "generated_at": "2026-12-19T01:40:14Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 277,
  "alerts": [
@@ -2127,7 +2127,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Ghana",
-   "onset": "Fri, 18 Dec 2026 21:04:42 GMT",
+   "onset": "Sat, 19 Dec 2026 01:18:53 GMT",
    "expires": null,
    "lat": 7.86882921639414,
    "lng": -0.6295970304755282,
@@ -2153,7 +2153,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Uganda, South Sudan",
-   "onset": "Fri, 18 Dec 2026 21:01:05 GMT",
+   "onset": "Sat, 19 Dec 2026 01:27:24 GMT",
    "expires": null,
    "lat": 4.093749734604228,
    "lng": 31.78844048590738,
@@ -2283,7 +2283,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Ghana",
-   "onset": "Fri, 18 Dec 2026 21:03:14 GMT",
+   "onset": "Sat, 19 Dec 2026 01:17:44 GMT",
    "expires": null,
    "lat": 9.753397005518755,
    "lng": -1.194391228993845,
