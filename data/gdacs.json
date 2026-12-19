@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:05:32Z",
+ "generated_at": "2026-12-19T14:20:43Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 286,
  "alerts": [
@@ -3072,6 +3072,19 @@
    "_evCode": "WF"
   },
   {
+   "title": "Green forest fire notification in India",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "India",
+   "onset": "Wed, 16 Dec 2026 08:27:55 GMT",
+   "expires": null,
+   "lat": 25.168478615964283,
+   "lng": 84.02882381928637,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in Central African Republic",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -3132,19 +3145,6 @@
    "expires": null,
    "lat": 7.644949111741817,
    "lng": 8.161742705478135,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in India",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "India",
-   "onset": "Wed, 16 Dec 2026 08:27:55 GMT",
-   "expires": null,
-   "lat": 25.167794319648365,
-   "lng": 84.02924421554305,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -3293,19 +3293,6 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Australia",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Australia",
-   "onset": "Tue, 15 Dec 2026 05:37:58 GMT",
-   "expires": null,
-   "lat": -19.584081530675885,
-   "lng": 146.6174391685464,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in Brazil",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -3327,6 +3314,19 @@
    "expires": null,
    "lat": -18.728533196357684,
    "lng": 143.81248907559726,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Tue, 15 Dec 2026 05:37:58 GMT",
+   "expires": null,
+   "lat": -19.584081530675885,
+   "lng": 146.6174391685464,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
