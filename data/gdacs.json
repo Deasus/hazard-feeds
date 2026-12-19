@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:20:43Z",
+ "generated_at": "2026-12-19T14:36:11Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 286,
  "alerts": [
@@ -1369,7 +1369,7 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in South Sudan, Central African Republic",
+   "title": "Green forest fire notification in Central African Republic, South Sudan",
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Central African Republic, South Sudan",
