@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:16:50Z",
+ "generated_at": "2026-12-19T09:32:03Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 284,
  "alerts": [
@@ -153,8 +153,8 @@
    "area": "Ecuador, Indonesia",
    "onset": "Fri, 18 Dec 2026 11:35:45 GMT",
    "expires": null,
-   "lat": 2.1923519,
-   "lng": 99.3812201,
+   "lat": -7.4628063,
+   "lng": 112.4330618,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
@@ -320,7 +320,7 @@
    "event": "Flood",
    "severity": "GREEN",
    "area": "Bolivia",
-   "onset": "Sat, 19 Dec 2026 08:35:43 GMT",
+   "onset": "Sat, 19 Dec 2026 09:15:51 GMT",
    "expires": null,
    "lat": -14.0,
    "lng": -65.0,
