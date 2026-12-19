@@ -2,24 +2,24 @@
  "feeds": {
   "gdacs": {
    "upstream": "https://www.gdacs.org/xml/rss.xml",
-   "last_attempt": "2026-12-19T19:45:15Z",
-   "ok": true,
+   "last_attempt": "2026-12-19T20:00:45Z",
+   "ok": false,
    "count": 300,
-   "last_success": "2026-12-19T19:45:15Z",
-   "error": null,
-   "last_change": "2026-12-19T19:45:15Z",
-   "last_failure": "2026-12-19T14:51:38Z"
+   "last_success": "2026-12-19T19:30:04Z",
+   "error": "RuntimeError: fetch failed after 3 attempts: <urlopen error timed out>",
+   "last_change": "2026-12-19T19:30:04Z",
+   "last_failure": "2026-12-19T20:00:45Z"
   },
   "volcano": {
    "upstream": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=VO&alertlevel=green;orange;red",
-   "last_attempt": "2026-12-19T19:45:15Z",
-   "ok": true,
+   "last_attempt": "2026-12-19T20:00:45Z",
+   "ok": false,
    "count": 23,
-   "last_success": "2026-12-19T19:45:15Z",
-   "error": null,
+   "last_success": "2026-12-19T19:30:04Z",
+   "error": "RuntimeError: fetch failed after 3 attempts: <urlopen error timed out>",
    "last_change": "2026-12-17T23:35:30Z",
-   "last_failure": "2026-12-19T17:13:30Z"
+   "last_failure": "2026-12-19T20:00:45Z"
   }
  },
- "generated_at": "2026-12-19T19:45:15Z"
+ "generated_at": "2026-12-19T20:00:45Z"
 }
