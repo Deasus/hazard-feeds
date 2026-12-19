@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:36:11Z",
+ "generated_at": "2026-12-19T15:52:49Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 286,
  "alerts": [
@@ -56,14 +56,14 @@
    "_evCode": "EQ"
   },
   {
-   "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, [unknown].",
+   "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, No people affected in 100km.",
    "event": "Earthquake",
    "severity": "GREEN",
    "area": "Central Mid-Atlantic Ridge",
    "onset": "Fri, 18 Dec 2026 20:04:55 GMT",
    "expires": null,
-   "lat": 0.6797,
-   "lng": -26.5235,
+   "lat": 0.7752,
+   "lng": -26.5406,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "EQ"
