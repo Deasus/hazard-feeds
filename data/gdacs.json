@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T20:46:14Z",
+ "generated_at": "2026-12-19T21:01:25Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 304,
+ "count": 305,
  "alerts": [
   {
    "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
@@ -1427,8 +1427,8 @@
    "area": "Chad",
    "onset": "Sat, 19 Dec 2026 12:29:50 GMT",
    "expires": null,
-   "lat": 9.557122499674247,
-   "lng": 18.74592218081246,
+   "lat": 9.556196202545213,
+   "lng": 18.746717736170798,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1830,8 +1830,8 @@
    "area": "South Sudan, Central African Republic",
    "onset": "Thu, 17 Dec 2026 04:20:52 GMT",
    "expires": null,
-   "lat": 7.793852316895781,
-   "lng": 25.019081413345507,
+   "lat": 7.793193527753213,
+   "lng": 25.02005545453364,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1850,14 +1850,27 @@
    "_evCode": "WF"
   },
   {
+   "title": "Green forest fire notification in Togo",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Togo",
+   "onset": "Sat, 19 Dec 2026 20:48:33 GMT",
+   "expires": null,
+   "lat": 9.054409038590201,
+   "lng": 0.817146168107481,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in Central African Republic, South Sudan",
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Central African Republic, South Sudan",
    "onset": "Sat, 19 Dec 2026 12:33:39 GMT",
    "expires": null,
-   "lat": 8.34188035552459,
-   "lng": 24.47906828896887,
+   "lat": 8.341903379159461,
+   "lng": 24.479049620650656,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1869,8 +1882,8 @@
    "area": "Central African Republic",
    "onset": "Thu, 17 Dec 2026 12:29:48 GMT",
    "expires": null,
-   "lat": 8.598511904040928,
-   "lng": 19.721560366598993,
+   "lat": 8.59843464756902,
+   "lng": 19.72193636740841,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1921,8 +1934,8 @@
    "area": "South Sudan, Central African Republic",
    "onset": "Fri, 18 Dec 2026 12:09:59 GMT",
    "expires": null,
-   "lat": 6.800430854385213,
-   "lng": 26.506651909678297,
+   "lat": 6.8004067144288545,
+   "lng": 26.506401165289063,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
