@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T13:35:07Z",
+ "generated_at": "2026-12-19T13:50:19Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 286,
  "alerts": [
@@ -2725,7 +2725,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Benin, Nigeria",
-   "onset": "Sat, 19 Dec 2026 08:38:43 GMT",
+   "onset": "Sat, 19 Dec 2026 13:29:02 GMT",
    "expires": null,
    "lat": 10.256034969376596,
    "lng": 3.9504323987975214,
@@ -2974,8 +2974,8 @@
    "area": "Australia",
    "onset": "Mon, 14 Dec 2026 21:11:31 GMT",
    "expires": null,
-   "lat": -12.287889337461616,
-   "lng": 142.81218411627776,
+   "lat": -12.28879444013081,
+   "lng": 142.81156610896676,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -3011,7 +3011,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Ethiopia, South Sudan",
-   "onset": "Sat, 19 Dec 2026 08:43:44 GMT",
+   "onset": "Sat, 19 Dec 2026 13:36:16 GMT",
    "expires": null,
    "lat": 8.633743190377253,
    "lng": 33.3860396718355,
