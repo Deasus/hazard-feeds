@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:58:58Z",
+ "generated_at": "2026-12-20T13:14:09Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 292,
  "alerts": [
@@ -489,7 +489,7 @@
    "event": "Flood",
    "severity": "GREEN",
    "area": "Bolivia",
-   "onset": "Sun, 20 Dec 2026 10:01:17 GMT",
+   "onset": "Sun, 20 Dec 2026 13:01:09 GMT",
    "expires": null,
    "lat": -14.0,
    "lng": -65.0,
@@ -2543,7 +2543,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Uganda, South Sudan",
-   "onset": "Sun, 20 Dec 2026 09:29:45 GMT",
+   "onset": "Sun, 20 Dec 2026 13:02:29 GMT",
    "expires": null,
    "lat": 4.093749734604228,
    "lng": 31.78844048590738,
