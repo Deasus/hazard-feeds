@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:28:34Z",
+ "generated_at": "2026-12-20T12:43:46Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 292,
  "alerts": [
@@ -1399,7 +1399,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Chad",
-   "onset": "Sun, 20 Dec 2026 08:27:12 GMT",
+   "onset": "Sun, 20 Dec 2026 12:26:22 GMT",
    "expires": null,
    "lat": 9.392420104331881,
    "lng": 18.034044177320418,
@@ -1542,7 +1542,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Australia",
-   "onset": "Sun, 20 Dec 2026 08:31:22 GMT",
+   "onset": "Sun, 20 Dec 2026 12:26:03 GMT",
    "expires": null,
    "lat": -15.94957494712358,
    "lng": 142.81299309797623,
