@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T08:40:36Z",
+ "generated_at": "2026-12-20T08:55:46Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 289,
  "alerts": [
@@ -1798,6 +1798,19 @@
    "_evCode": "WF"
   },
   {
+   "title": "Green forest fire notification in Côte d'Ivoire",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Côte d'Ivoire",
+   "onset": "Wed, 16 Dec 2026 00:09:30 GMT",
+   "expires": null,
+   "lat": 9.133916670960524,
+   "lng": -3.644900698282814,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in South Sudan, Central African Republic",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -1806,19 +1819,6 @@
    "expires": null,
    "lat": 7.79298177089552,
    "lng": 25.020618609012875,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in Côte d'Ivoire",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Côte d'Ivoire",
-   "onset": "Wed, 16 Dec 2026 00:09:30 GMT",
-   "expires": null,
-   "lat": 9.13371264783946,
-   "lng": -3.645340262855178,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1880,7 +1880,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Togo",
-   "onset": "Sun, 20 Dec 2026 04:53:43 GMT",
+   "onset": "Sun, 20 Dec 2026 08:45:37 GMT",
    "expires": null,
    "lat": 9.054409038590201,
    "lng": 0.817146168107481,
