@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T02:20:43Z",
+ "generated_at": "2026-12-20T02:05:36Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 288,
  "alerts": [
@@ -95,7 +95,7 @@
    "_evCode": "EQ"
   },
   {
-   "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, [unknown].",
+   "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, No people affected in 100km.",
    "event": "Earthquake",
    "severity": "GREEN",
    "area": "Central Mid-Atlantic Ridge",
@@ -108,7 +108,7 @@
    "_evCode": "EQ"
   },
   {
-   "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 50 thousand in MMI VI.",
+   "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 5 thousand in MMI VI.",
    "event": "Earthquake",
    "severity": "GREEN",
    "area": "Russia",
