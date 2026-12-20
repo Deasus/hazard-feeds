@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:10:55Z",
+ "generated_at": "2026-12-20T09:26:27Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 289,
  "alerts": [
@@ -1971,7 +1971,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan",
-   "onset": "Sun, 20 Dec 2026 05:02:30 GMT",
+   "onset": "Sun, 20 Dec 2026 09:11:12 GMT",
    "expires": null,
    "lat": 4.8730973621857,
    "lng": 30.632476079478156,
