@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:11:10Z",
+ "generated_at": "2026-12-21T08:26:23Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 279,
  "alerts": [
@@ -56,19 +56,6 @@
    "_evCode": "EQ"
   },
   {
-   "title": "Green forest fire notification in South Sudan",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "South Sudan",
-   "onset": "Mon, 21 Dec 2026 08:00:24 GMT",
-   "expires": null,
-   "lat": 5.678753693881742,
-   "lng": 28.654278366476834,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in Australia",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -77,6 +64,19 @@
    "expires": null,
    "lat": -29.735425925160307,
    "lng": 126.14676355875886,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in South Sudan",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "South Sudan",
+   "onset": "Mon, 21 Dec 2026 08:00:24 GMT",
+   "expires": null,
+   "lat": 5.678753693881742,
+   "lng": 28.654278366476834,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -229,32 +229,6 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan",
-   "onset": "Sun, 20 Dec 2026 16:01:53 GMT",
-   "expires": null,
-   "lat": 5.176666726986158,
-   "lng": 28.715448598871667,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in South Sudan",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "South Sudan",
-   "onset": "Sun, 20 Dec 2026 16:02:06 GMT",
-   "expires": null,
-   "lat": 5.5344761522818935,
-   "lng": 28.75651654193678,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in South Sudan",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "South Sudan",
    "onset": "Sat, 19 Dec 2026 16:01:15 GMT",
    "expires": null,
    "lat": 5.739252384773524,
@@ -272,6 +246,32 @@
    "expires": null,
    "lat": 7.634028321364882,
    "lng": 24.350649094095928,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in South Sudan",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "South Sudan",
+   "onset": "Sun, 20 Dec 2026 16:01:53 GMT",
+   "expires": null,
+   "lat": 5.176666726986158,
+   "lng": 28.715448598871667,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in South Sudan",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "South Sudan",
+   "onset": "Sun, 20 Dec 2026 16:02:06 GMT",
+   "expires": null,
+   "lat": 5.5344761522818935,
+   "lng": 28.75651654193678,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -346,7 +346,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Ethiopia, South Sudan",
-   "onset": "Mon, 21 Dec 2026 00:04:09 GMT",
+   "onset": "Mon, 21 Dec 2026 08:06:13 GMT",
    "expires": null,
    "lat": 7.248767445105279,
    "lng": 34.32731140601043,
@@ -472,6 +472,19 @@
    "_evCode": "WF"
   },
   {
+   "title": "Green forest fire notification in South Sudan",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "South Sudan",
+   "onset": "Sun, 20 Dec 2026 16:15:19 GMT",
+   "expires": null,
+   "lat": 5.532452401579023,
+   "lng": 28.568829103145152,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in Central African Republic",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -493,19 +506,6 @@
    "expires": null,
    "lat": 8.424261809164445,
    "lng": 23.46778313658547,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in South Sudan",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "South Sudan",
-   "onset": "Sun, 20 Dec 2026 16:15:19 GMT",
-   "expires": null,
-   "lat": 5.532452401579023,
-   "lng": 28.568829103145152,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -619,7 +619,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Ghana",
-   "onset": "Mon, 21 Dec 2026 00:08:04 GMT",
+   "onset": "Mon, 21 Dec 2026 08:11:46 GMT",
    "expires": null,
    "lat": 7.43573248681451,
    "lng": -0.48284680742100816,
@@ -628,27 +628,14 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Ghana",
+   "title": "Green forest fire notification in South Sudan, Central African Republic",
    "event": "Wildfire",
    "severity": "GREEN",
-   "area": "Ghana",
-   "onset": "Sat, 19 Dec 2026 16:07:25 GMT",
+   "area": "South Sudan, Central African Republic",
+   "onset": "Fri, 18 Dec 2026 16:03:34 GMT",
    "expires": null,
-   "lat": 10.012044186769357,
-   "lng": -1.133969604896372,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in Central African Republic",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Central African Republic",
-   "onset": "Sat, 19 Dec 2026 12:09:23 GMT",
-   "expires": null,
-   "lat": 6.975393221635487,
-   "lng": 25.031966940421064,
+   "lat": 6.598006853950742,
+   "lng": 26.54600297411999,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -675,19 +662,6 @@
    "expires": null,
    "lat": 7.186354778309341,
    "lng": 25.023176389775443,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in South Sudan, Central African Republic",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "South Sudan, Central African Republic",
-   "onset": "Fri, 18 Dec 2026 16:03:34 GMT",
-   "expires": null,
-   "lat": 6.598394530578222,
-   "lng": 26.546135058644865,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -753,6 +727,32 @@
    "expires": null,
    "lat": 8.70285019619856,
    "lng": 21.61455477800014,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Ghana",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Ghana",
+   "onset": "Sat, 19 Dec 2026 16:07:25 GMT",
+   "expires": null,
+   "lat": 10.012044186769357,
+   "lng": -1.133969604896372,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Central African Republic",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Central African Republic",
+   "onset": "Sat, 19 Dec 2026 12:09:23 GMT",
+   "expires": null,
+   "lat": 6.975393221635487,
+   "lng": 25.031966940421064,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -827,7 +827,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Cameroon",
-   "onset": "Mon, 21 Dec 2026 00:11:56 GMT",
+   "onset": "Mon, 21 Dec 2026 08:14:52 GMT",
    "expires": null,
    "lat": 8.061303694798445,
    "lng": 12.77619697168915,
@@ -840,7 +840,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Senegal, Gambia",
-   "onset": "Mon, 21 Dec 2026 00:09:38 GMT",
+   "onset": "Mon, 21 Dec 2026 08:12:17 GMT",
    "expires": null,
    "lat": 13.451592942813114,
    "lng": -14.036146791361174,
@@ -892,7 +892,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Ethiopia, South Sudan",
-   "onset": "Mon, 21 Dec 2026 00:11:41 GMT",
+   "onset": "Mon, 21 Dec 2026 08:13:53 GMT",
    "expires": null,
    "lat": 7.28760421631056,
    "lng": 34.07227552619764,
@@ -1100,7 +1100,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan",
-   "onset": "Mon, 21 Dec 2026 00:14:32 GMT",
+   "onset": "Mon, 21 Dec 2026 08:19:33 GMT",
    "expires": null,
    "lat": 5.850077779095012,
    "lng": 27.783069830011407,
@@ -1343,6 +1343,19 @@
    "_evCode": "WF"
   },
   {
+   "title": "Green forest fire notification in Chad",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Chad",
+   "onset": "Sat, 19 Dec 2026 12:29:50 GMT",
+   "expires": null,
+   "lat": 9.555572008242217,
+   "lng": 18.74805632743008,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in Central African Republic, Sudan",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -1434,14 +1447,14 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Chad",
+   "title": "Green forest fire notification in Nigeria",
    "event": "Wildfire",
    "severity": "GREEN",
-   "area": "Chad",
-   "onset": "Sat, 19 Dec 2026 12:29:50 GMT",
+   "area": "Nigeria",
+   "onset": "Mon, 21 Dec 2026 00:34:28 GMT",
    "expires": null,
-   "lat": 9.555572008242217,
-   "lng": 18.74805632743008,
+   "lat": 10.832146672989238,
+   "lng": 6.244383998629629,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1481,19 +1494,6 @@
    "expires": null,
    "lat": 8.433242660264401,
    "lng": 22.70180471015803,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in Nigeria",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Nigeria",
-   "onset": "Mon, 21 Dec 2026 00:34:28 GMT",
-   "expires": null,
-   "lat": 10.832146672989238,
-   "lng": 6.244383998629629,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2019,6 +2019,19 @@
    "_evCode": "WF"
   },
   {
+   "title": "Green forest fire notification in South Sudan, Central African Republic",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "South Sudan, Central African Republic",
+   "onset": "Sat, 19 Dec 2026 12:39:52 GMT",
+   "expires": null,
+   "lat": 7.895242026718834,
+   "lng": 25.49004724313159,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in Nigeria",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -2079,19 +2092,6 @@
    "expires": null,
    "lat": 5.905199021728385,
    "lng": 28.644180044813194,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in South Sudan, Central African Republic",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "South Sudan, Central African Republic",
-   "onset": "Sat, 19 Dec 2026 12:39:52 GMT",
-   "expires": null,
-   "lat": 7.895242026718834,
-   "lng": 25.49004724313159,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2331,19 +2331,6 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in South Sudan",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "South Sudan",
-   "onset": "Sun, 20 Dec 2026 01:18:41 GMT",
-   "expires": null,
-   "lat": 5.475274149971398,
-   "lng": 28.756542271881624,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in Ethiopia, South Sudan",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -2352,6 +2339,19 @@
    "expires": null,
    "lat": 7.918812473311219,
    "lng": 33.25029220982951,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in South Sudan",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "South Sudan",
+   "onset": "Sun, 20 Dec 2026 01:18:41 GMT",
+   "expires": null,
+   "lat": 5.475274149971398,
+   "lng": 28.756542271881624,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2474,19 +2474,6 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in South Sudan, Central African Republic",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "South Sudan, Central African Republic",
-   "onset": "Mon, 21 Dec 2026 01:18:41 GMT",
-   "expires": null,
-   "lat": 6.953306273252023,
-   "lng": 26.210510842325412,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in Nigeria",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -2495,6 +2482,19 @@
    "expires": null,
    "lat": 8.39189927198171,
    "lng": 9.995510261240755,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in South Sudan, Central African Republic",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "South Sudan, Central African Republic",
+   "onset": "Mon, 21 Dec 2026 01:18:41 GMT",
+   "expires": null,
+   "lat": 6.953306273252023,
+   "lng": 26.210510842325412,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -3429,8 +3429,8 @@
    "area": "Indonesia",
    "onset": "Thu, 29 Oct 2026 09:29:04 GMT",
    "expires": null,
-   "lat": -0.5827529,
-   "lng": 100.6133379,
+   "lat": -8.7892855,
+   "lng": 117.146169,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
