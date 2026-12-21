@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-12-21T20:36:54Z",
+ "generated_at": "2026-12-21T21:22:22Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 298,
+ "count": 299,
  "alerts": [
+  {
+   "title": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
+   "event": "Earthquake",
+   "severity": "GREEN",
+   "area": "United States",
+   "onset": "Mon, 21 Dec 2026 20:53:31 GMT",
+   "expires": null,
+   "lat": 52.2169,
+   "lng": -174.9995,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "EQ"
+  },
   {
    "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
    "event": "Earthquake",
