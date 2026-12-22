@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:15:32Z",
+ "generated_at": "2026-12-22T07:30:44Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 264,
  "alerts": [
@@ -281,7 +281,7 @@
    "event": "Flood",
    "severity": "GREEN",
    "area": "Italy",
-   "onset": "Tue, 22 Dec 2026 06:43:43 GMT",
+   "onset": "Tue, 22 Dec 2026 07:13:51 GMT",
    "expires": null,
    "lat": 41.3906237,
    "lng": 14.2031994,
@@ -684,7 +684,7 @@
    "event": "Flood",
    "severity": "GREEN",
    "area": "Bolivia",
-   "onset": "Tue, 22 Dec 2026 06:43:14 GMT",
+   "onset": "Tue, 22 Dec 2026 07:12:54 GMT",
    "expires": null,
    "lat": -14.0,
    "lng": -65.0,
@@ -3234,8 +3234,8 @@
    "area": "Indonesia",
    "onset": "Thu, 29 Oct 2026 09:29:04 GMT",
    "expires": null,
-   "lat": -7.3032412,
-   "lng": 110.0044145,
+   "lat": -0.5827529,
+   "lng": 100.6133379,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
