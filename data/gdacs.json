@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T10:02:34Z",
+ "generated_at": "2026-12-22T10:17:44Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 266,
+ "count": 267,
  "alerts": [
   {
    "title": "Green notification for tropical cyclone EIGHT-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
@@ -41,6 +41,19 @@
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "EQ"
+  },
+  {
+   "title": "Green flood alert in Democratic Republic of Congo",
+   "event": "Flood",
+   "severity": "GREEN",
+   "area": "Democratic Republic of Congo",
+   "onset": "Tue, 22 Dec 2026 10:04:30 GMT",
+   "expires": null,
+   "lat": -4.4556553,
+   "lng": 15.2291133,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "FL"
   },
   {
    "title": "Green forest fire notification in South Sudan",
@@ -294,7 +307,7 @@
    "event": "Flood",
    "severity": "GREEN",
    "area": "Italy",
-   "onset": "Tue, 22 Dec 2026 09:33:55 GMT",
+   "onset": "Tue, 22 Dec 2026 10:04:11 GMT",
    "expires": null,
    "lat": 44.3996319,
    "lng": 11.247554,
@@ -697,7 +710,7 @@
    "event": "Flood",
    "severity": "GREEN",
    "area": "Bolivia",
-   "onset": "Tue, 22 Dec 2026 09:33:22 GMT",
+   "onset": "Tue, 22 Dec 2026 10:03:39 GMT",
    "expires": null,
    "lat": -14.0,
    "lng": -65.0,
@@ -3345,19 +3358,6 @@
    "_evCode": "DR"
   },
   {
-   "title": "Drought is on going in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
-   "event": "Drought",
-   "severity": "GREEN",
-   "area": "Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
-   "onset": "Wed, 28 Oct 2026 18:05:01 GMT",
-   "expires": null,
-   "lat": 25.969,
-   "lng": 97.496,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "DR"
-  },
-  {
    "title": "Drought is on going in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda",
    "event": "Drought",
    "severity": "ORANGE",
@@ -3368,6 +3368,19 @@
    "lng": 30.407,
    "source": "GDACS",
    "_gdacsLevel": "ORANGE",
+   "_evCode": "DR"
+  },
+  {
+   "title": "Drought is on going in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
+   "event": "Drought",
+   "severity": "GREEN",
+   "area": "Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
+   "onset": "Wed, 28 Oct 2026 18:05:01 GMT",
+   "expires": null,
+   "lat": 25.969,
+   "lng": 97.496,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
    "_evCode": "DR"
   },
   {
