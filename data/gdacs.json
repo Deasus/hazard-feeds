@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-22T17:09:20Z",
+ "generated_at": "2026-12-22T19:56:56Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 281,
  "alerts": [
   {
-   "title": "Green notification for tropical cyclone EIGHT-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
+   "title": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
    "event": "Tropical Cyclone",
    "severity": "GREEN",
    "area": "French Polynesia",
    "onset": "Tue, 22 Dec 2026 08:20:34 GMT",
    "expires": null,
-   "lat": -10.3,
-   "lng": -147.0,
+   "lat": -11.6,
+   "lng": -148.0,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "TC"
@@ -3592,19 +3592,6 @@
    "_evCode": "DR"
   },
   {
-   "title": "Drought is on going in Angola, Democratic Republic of Congo, Republic of Congo, Cameroon, Gabon, Equatorial Guinea",
-   "event": "Drought",
-   "severity": "GREEN",
-   "area": "Angola, Democratic Republic of Congo, Republic of Congo, Cameroon, Gabon, Equatorial Guinea",
-   "onset": "Wed, 04 Feb 2026 09:58:20 GMT",
-   "expires": null,
-   "lat": -0.308,
-   "lng": 10.898,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "DR"
-  },
-  {
    "title": "Drought is on going in Austria, Switzerland, Germany, Denmark, Spain, France, Italy, Sweden",
    "event": "Drought",
    "severity": "GREEN",
@@ -3613,6 +3600,19 @@
    "expires": null,
    "lat": 47.27,
    "lng": 6.518,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "DR"
+  },
+  {
+   "title": "Drought is on going in Angola, Democratic Republic of Congo, Republic of Congo, Cameroon, Gabon, Equatorial Guinea",
+   "event": "Drought",
+   "severity": "GREEN",
+   "area": "Angola, Democratic Republic of Congo, Republic of Congo, Cameroon, Gabon, Equatorial Guinea",
+   "onset": "Wed, 04 Feb 2026 09:58:20 GMT",
+   "expires": null,
+   "lat": -0.308,
+   "lng": 10.898,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "DR"
