@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:01:50Z",
+ "generated_at": "2026-12-22T09:17:03Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 266,
  "alerts": [
@@ -3319,7 +3319,7 @@
    "_evCode": "DR"
   },
   {
-   "title": "Drought is on going in China, Kyrgyzstan, Kazakhstan, Mongolia",
+   "title": "Drought is on going in China, Kazakhstan, Mongolia",
    "event": "Drought",
    "severity": "GREEN",
    "area": "China, Kazakhstan, Mongolia",
@@ -3358,7 +3358,7 @@
    "_evCode": "DR"
   },
   {
-   "title": "Drought is on going in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+   "title": "Drought is on going in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda",
    "event": "Drought",
    "severity": "ORANGE",
    "area": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda",
@@ -3384,7 +3384,7 @@
    "_evCode": "DR"
   },
   {
-   "title": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+   "title": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
    "event": "Drought",
    "severity": "ORANGE",
    "area": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
@@ -3410,7 +3410,7 @@
    "_evCode": "DR"
   },
   {
-   "title": "Drought is on going in Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
+   "title": "Drought is on going in Austria, Switzerland, Germany, Denmark, Spain, France, Italy, Sweden",
    "event": "Drought",
    "severity": "GREEN",
    "area": "Austria, Switzerland, Germany, Denmark, Spain, France, Italy, Sweden",
@@ -3449,7 +3449,7 @@
    "_evCode": "DR"
   },
   {
-   "title": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
+   "title": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , Guyana, Panama, Peru, Suriname, Venezuela",
    "event": "Drought",
    "severity": "ORANGE",
    "area": "Aruba, Bolivia, Brazil, Colombia, , Guyana, Panama, Peru, Suriname, Venezuela",
