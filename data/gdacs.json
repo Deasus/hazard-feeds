@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T08:46:38Z",
+ "generated_at": "2026-12-22T09:01:50Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 266,
  "alerts": [
@@ -3345,7 +3345,7 @@
    "_evCode": "DR"
   },
   {
-   "title": "Drought is on going in Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam",
+   "title": "Drought is on going in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
    "event": "Drought",
    "severity": "GREEN",
    "area": "Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
