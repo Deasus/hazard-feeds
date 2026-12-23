@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:29:15Z",
+ "generated_at": "2026-12-23T14:44:29Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 225,
  "alerts": [
@@ -2825,7 +2825,7 @@
    "_evCode": "DR"
   },
   {
-   "title": "Drought is on going in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda",
+   "title": "Drought is on going in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
    "event": "Drought",
    "severity": "ORANGE",
    "area": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
@@ -2838,7 +2838,7 @@
    "_evCode": "DR"
   },
   {
-   "title": "Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
+   "title": "Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
    "event": "Drought",
    "severity": "ORANGE",
    "area": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
@@ -2851,7 +2851,7 @@
    "_evCode": "DR"
   },
   {
-   "title": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , Guyana, Panama, Peru, Suriname, Venezuela",
+   "title": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela",
    "event": "Drought",
    "severity": "ORANGE",
    "area": "Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela",
@@ -2877,7 +2877,7 @@
    "_evCode": "DR"
   },
   {
-   "title": "Drought is on going in Angola, Democratic Republic of Congo, Republic of Congo, Cameroon, Gabon, Equatorial Guinea",
+   "title": "Drought is on going in Angola, Democratic Republic of Congo, Central African Republic, Republic of Congo, Cameroon, Gabon, Equatorial Guinea, Nigeria, Chad",
    "event": "Drought",
    "severity": "GREEN",
    "area": "Angola, Democratic Republic of Congo, Central African Republic, Republic of Congo, Cameroon, Gabon, Equatorial Guinea, Nigeria, Chad",
