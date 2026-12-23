@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:19:25Z",
+ "generated_at": "2026-12-23T20:34:33Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 234,
  "alerts": [
@@ -2194,8 +2194,8 @@
    "area": "South Sudan",
    "onset": "Sun, 13 Dec 2026 16:03:28 GMT",
    "expires": null,
-   "lat": 5.680217216201739,
-   "lng": 29.446865757812596,
+   "lat": 5.680193846562114,
+   "lng": 29.446857675906468,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2337,8 +2337,8 @@
    "area": "South Sudan",
    "onset": "Wed, 23 Dec 2026 16:17:53 GMT",
    "expires": null,
-   "lat": 4.987058906170714,
-   "lng": 30.155076550887596,
+   "lat": 4.985784552278481,
+   "lng": 30.15596643679682,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -2400,7 +2400,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Nigeria",
-   "onset": "Wed, 23 Dec 2026 16:18:43 GMT",
+   "onset": "Wed, 23 Dec 2026 20:18:20 GMT",
    "expires": null,
    "lat": 8.39189927198171,
    "lng": 9.995510261240755,
@@ -2413,7 +2413,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan, Central African Republic",
-   "onset": "Wed, 23 Dec 2026 16:17:46 GMT",
+   "onset": "Wed, 23 Dec 2026 20:19:06 GMT",
    "expires": null,
    "lat": 6.953306273252023,
    "lng": 26.210510842325412,
@@ -2428,8 +2428,8 @@
    "area": "Nigeria",
    "onset": "Fri, 11 Dec 2026 16:02:41 GMT",
    "expires": null,
-   "lat": 8.600602701317358,
-   "lng": 5.4102002346950036,
+   "lat": 8.600841392373797,
+   "lng": 5.410374114750251,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
