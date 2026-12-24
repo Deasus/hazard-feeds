@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:54:30Z",
+ "generated_at": "2026-12-24T21:09:52Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 204,
  "alerts": [
@@ -10,8 +10,8 @@
    "area": "French Polynesia",
    "onset": "Tue, 22 Dec 2026 08:20:34 GMT",
    "expires": null,
-   "lat": -14.6,
-   "lng": -149.0,
+   "lat": -14.9,
+   "lng": -148.9,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "TC"
