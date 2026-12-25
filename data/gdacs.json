@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T05:32:02Z",
+ "generated_at": "2026-12-25T07:18:13Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 167,
+ "count": 168,
  "alerts": [
   {
    "title": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
@@ -277,19 +277,6 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Chad",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Chad",
-   "onset": "Fri, 25 Dec 2026 00:01:44 GMT",
-   "expires": null,
-   "lat": 8.228016553354815,
-   "lng": 17.074008492535096,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in Central African Republic, Chad",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -298,6 +285,19 @@
    "expires": null,
    "lat": 8.13483376391039,
    "lng": 18.176885408633073,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Chad",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Chad",
+   "onset": "Fri, 25 Dec 2026 00:01:44 GMT",
+   "expires": null,
+   "lat": 8.228016553354815,
+   "lng": 17.074008492535096,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -411,7 +411,7 @@
    "event": "Flood",
    "severity": "GREEN",
    "area": "Italy",
-   "onset": "Thu, 24 Dec 2026 23:29:52 GMT",
+   "onset": "Fri, 25 Dec 2026 07:05:08 GMT",
    "expires": null,
    "lat": 44.3996319,
    "lng": 11.247554,
@@ -788,7 +788,7 @@
    "event": "Flood",
    "severity": "GREEN",
    "area": "Bolivia",
-   "onset": "Thu, 24 Dec 2026 23:27:46 GMT",
+   "onset": "Fri, 25 Dec 2026 07:03:32 GMT",
    "expires": null,
    "lat": -10.9690231,
    "lng": -66.8159059,
@@ -1980,6 +1980,19 @@
    "_evCode": "WF"
   },
   {
+   "title": "Green flood alert in United States",
+   "event": "Flood",
+   "severity": "GREEN",
+   "area": "United States",
+   "onset": "Fri, 20 Nov 2026 09:07:26 GMT",
+   "expires": null,
+   "lat": 30.6102718,
+   "lng": -88.1915442,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "FL"
+  },
+  {
    "title": "Green flood alert in Indonesia",
    "event": "Flood",
    "severity": "GREEN",
@@ -1999,8 +2012,8 @@
    "area": "Ecuador",
    "onset": "Thu, 17 Sep 2026 10:54:34 GMT",
    "expires": null,
-   "lat": -0.3158526,
-   "lng": -79.2224149,
+   "lat": -2.4672782,
+   "lng": -80.5629601,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
