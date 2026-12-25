@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T12:22:15Z",
+ "generated_at": "2026-12-25T12:37:25Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 168,
  "alerts": [
@@ -1681,6 +1681,19 @@
    "_evCode": "WF"
   },
   {
+   "title": "Green forest fire notification in Brazil",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Brazil",
+   "onset": "Tue, 22 Dec 2026 00:13:32 GMT",
+   "expires": null,
+   "lat": 1.5588110895220477,
+   "lng": -60.56856159404037,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in South Sudan",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -1698,7 +1711,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan",
-   "onset": "Fri, 25 Dec 2026 08:15:54 GMT",
+   "onset": "Fri, 25 Dec 2026 12:16:04 GMT",
    "expires": null,
    "lat": 7.212130404981843,
    "lng": 26.46108074113427,
@@ -1741,19 +1754,6 @@
    "expires": null,
    "lat": 5.907640904955575,
    "lng": 28.643228358712527,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in Brazil",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Brazil",
-   "onset": "Tue, 22 Dec 2026 00:13:32 GMT",
-   "expires": null,
-   "lat": 1.558678140552987,
-   "lng": -60.56832825338392,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
