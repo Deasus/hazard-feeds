@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-12-25T20:28:17Z",
+ "generated_at": "2026-12-25T22:30:09Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 173,
+ "count": 174,
  "alerts": [
+  {
+   "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV.",
+   "event": "Earthquake",
+   "severity": "GREEN",
+   "area": "Indonesia",
+   "onset": "Fri, 25 Dec 2026 22:06:14 GMT",
+   "expires": null,
+   "lat": 0.8933,
+   "lng": 119.93,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "EQ"
+  },
   {
    "title": "Green forest fire notification in Brazil",
    "event": "Wildfire",
