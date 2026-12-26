@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T09:54:25Z",
+ "generated_at": "2026-12-26T12:11:18Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 155,
+ "count": 156,
  "alerts": [
   {
    "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
@@ -36,8 +36,21 @@
    "area": "Australia",
    "onset": "Sat, 26 Dec 2026 08:00:23 GMT",
    "expires": null,
-   "lat": -19.09357898768714,
-   "lng": 142.40885721613415,
+   "lat": -19.09272658569769,
+   "lng": 142.41177414643374,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Sat, 26 Dec 2026 12:00:39 GMT",
+   "expires": null,
+   "lat": -18.57605314825103,
+   "lng": 142.87190763954237,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -49,8 +62,8 @@
    "area": "Australia",
    "onset": "Sat, 26 Dec 2026 08:00:35 GMT",
    "expires": null,
-   "lat": -18.049948391664472,
-   "lng": 143.8261545837634,
+   "lat": -18.046167835382374,
+   "lng": 143.8331202707916,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -88,8 +101,8 @@
    "area": "Australia",
    "onset": "Sat, 26 Dec 2026 08:00:42 GMT",
    "expires": null,
-   "lat": -19.470711967193438,
-   "lng": 143.6962119051769,
+   "lat": -19.471808109119177,
+   "lng": 143.69844576878404,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -320,7 +333,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "South Sudan, Central African Republic",
-   "onset": "Sat, 26 Dec 2026 08:01:51 GMT",
+   "onset": "Sat, 26 Dec 2026 12:01:59 GMT",
    "expires": null,
    "lat": 6.1817464796843025,
    "lng": 26.75582191310462,
@@ -777,8 +790,8 @@
    "area": "Australia",
    "onset": "Thu, 17 Dec 2026 16:00:58 GMT",
    "expires": null,
-   "lat": -29.92583273709191,
-   "lng": 131.4081975196725,
+   "lat": -29.922866665663907,
+   "lng": 131.41074814586275,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
