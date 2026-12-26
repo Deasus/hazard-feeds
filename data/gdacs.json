@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-12-26T08:38:22Z",
+ "generated_at": "2026-12-26T09:54:25Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 154,
+ "count": 155,
  "alerts": [
+  {
+   "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+   "event": "Earthquake",
+   "severity": "ORANGE",
+   "area": "China",
+   "onset": "Sat, 26 Dec 2026 09:18:16 GMT",
+   "expires": null,
+   "lat": 29.0843,
+   "lng": 105.6369,
+   "source": "GDACS",
+   "_gdacsLevel": "ORANGE",
+   "_evCode": "EQ"
+  },
   {
    "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV.",
    "event": "Earthquake",
