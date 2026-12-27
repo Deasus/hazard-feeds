@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T12:31:13Z",
+ "generated_at": "2026-12-27T13:16:52Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 139,
+ "count": 140,
  "alerts": [
   {
    "title": "Green earthquake (Magnitude 5.5M, Depth:639.433km) in Indonesia 26/12/2026 21:08 UTC, Few people affected in 100km.",
@@ -866,7 +866,7 @@
    "event": "Flood",
    "severity": "GREEN",
    "area": "Bolivia",
-   "onset": "Sun, 27 Dec 2026 12:22:16 GMT",
+   "onset": "Sun, 27 Dec 2026 12:50:39 GMT",
    "expires": null,
    "lat": -10.9690231,
    "lng": -66.8159059,
@@ -1637,6 +1637,19 @@
    "expires": null,
    "lat": -7.3032412,
    "lng": 110.0044145,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "FL"
+  },
+  {
+   "title": "Green flood alert in Ecuador",
+   "event": "Flood",
+   "severity": "GREEN",
+   "area": "Ecuador",
+   "onset": "Thu, 17 Sep 2026 10:54:34 GMT",
+   "expires": null,
+   "lat": 0.9668153,
+   "lng": -79.6523847,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
