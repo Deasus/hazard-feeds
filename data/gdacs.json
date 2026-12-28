@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:22:48Z",
+ "generated_at": "2026-12-28T14:37:56Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 124,
  "alerts": [
@@ -17,7 +17,7 @@
    "_evCode": "EQ"
   },
   {
-   "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in MMI>=III.",
+   "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, No people affected in 100km.",
    "event": "Earthquake",
    "severity": "GREEN",
    "area": "Papua New Guinea",
@@ -892,7 +892,7 @@
    "event": "Flood",
    "severity": "GREEN",
    "area": "Bolivia",
-   "onset": "Mon, 28 Dec 2026 13:59:22 GMT",
+   "onset": "Mon, 28 Dec 2026 14:29:04 GMT",
    "expires": null,
    "lat": -16.9932247,
    "lng": -64.947181,
