@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:23:35Z",
+ "generated_at": "2026-12-29T20:38:48Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 130,
  "alerts": [
@@ -1070,6 +1070,19 @@
    "_evCode": "WF"
   },
   {
+   "title": "Green forest fire notification in Central African Republic",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Central African Republic",
+   "onset": "Wed, 23 Dec 2026 12:03:10 GMT",
+   "expires": null,
+   "lat": 7.762865982430554,
+   "lng": 24.54101843001156,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in Australia",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -1104,19 +1117,6 @@
    "expires": null,
    "lat": 9.040246763143882,
    "lng": 10.641877112601556,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
-   "title": "Green forest fire notification in Central African Republic",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Central African Republic",
-   "onset": "Wed, 23 Dec 2026 12:03:10 GMT",
-   "expires": null,
-   "lat": 7.762865982430554,
-   "lng": 24.54101843001156,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -1265,19 +1265,6 @@
    "_evCode": "WF"
   },
   {
-   "title": "Green forest fire notification in Nigeria",
-   "event": "Wildfire",
-   "severity": "GREEN",
-   "area": "Nigeria",
-   "onset": "Fri, 25 Dec 2026 16:06:27 GMT",
-   "expires": null,
-   "lat": 10.9628629346732,
-   "lng": 5.695450701404882,
-   "source": "GDACS",
-   "_gdacsLevel": "GREEN",
-   "_evCode": "WF"
-  },
-  {
    "title": "Green forest fire notification in Ghana",
    "event": "Wildfire",
    "severity": "GREEN",
@@ -1286,6 +1273,19 @@
    "expires": null,
    "lat": 7.392573790362679,
    "lng": -0.543217270885531,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Nigeria",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Nigeria",
+   "onset": "Fri, 25 Dec 2026 16:06:27 GMT",
+   "expires": null,
+   "lat": 10.961896621472754,
+   "lng": 5.6963388636197685,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
