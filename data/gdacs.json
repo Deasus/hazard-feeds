@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T08:28:51Z",
+ "generated_at": "2026-12-29T08:44:00Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 117,
+ "count": 118,
  "alerts": [
   {
    "title": "Green earthquake (Magnitude 5.6M, Depth:618.708km) in Fiji 28/12/2026 07:08 UTC, 2 thousand in 100km.",
@@ -51,6 +51,19 @@
    "expires": null,
    "lat": -23.5506507,
    "lng": -46.6333824,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "FL"
+  },
+  {
+   "title": "Green flood alert in Türkiye",
+   "event": "Flood",
+   "severity": "GREEN",
+   "area": "Türkiye",
+   "onset": "Tue, 29 Dec 2026 08:26:48 GMT",
+   "expires": null,
+   "lat": 36.9279654,
+   "lng": 30.7276865,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "FL"
