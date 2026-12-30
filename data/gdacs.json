@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T05:30:49Z",
+ "generated_at": "2026-12-30T07:47:47Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 118,
+ "count": 119,
  "alerts": [
   {
    "title": "Green earthquake (Magnitude 5.6M, Depth:618.708km) in Fiji 28/12/2026 07:08 UTC, 2 thousand in 100km.",
@@ -15,6 +15,19 @@
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "EQ"
+  },
+  {
+   "title": "Green flood alert in Seychelles",
+   "event": "Flood",
+   "severity": "GREEN",
+   "area": "Seychelles",
+   "onset": "Wed, 30 Dec 2026 07:39:56 GMT",
+   "expires": null,
+   "lat": -4.6837955,
+   "lng": 55.492638,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "FL"
   },
   {
    "title": "Green forest fire notification in Central African Republic",
@@ -1074,7 +1087,7 @@
    "event": "Flood",
    "severity": "GREEN",
    "area": "Bolivia",
-   "onset": "Tue, 29 Dec 2026 23:28:52 GMT",
+   "onset": "Wed, 30 Dec 2026 07:27:08 GMT",
    "expires": null,
    "lat": -21.5339671,
    "lng": -64.7340625,
