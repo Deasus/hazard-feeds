@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-12-30T12:52:06Z",
+ "generated_at": "2026-12-30T13:37:50Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 122,
+ "count": 123,
  "alerts": [
+  {
+   "title": "Green earthquake (Magnitude 6M, Depth:186.875km) in Argentina 30/12/2026 13:08 UTC, 2 thousand in MMI>=III.",
+   "event": "Earthquake",
+   "severity": "GREEN",
+   "area": "Argentina",
+   "onset": "Wed, 30 Dec 2026 13:27:41 GMT",
+   "expires": null,
+   "lat": -23.9806,
+   "lng": -66.7402,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "EQ"
+  },
   {
    "title": "Green forest fire notification in Australia",
    "event": "Wildfire",
