@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T13:37:50Z",
+ "generated_at": "2026-12-30T13:53:00Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 123,
  "alerts": [
   {
-   "title": "Green earthquake (Magnitude 6M, Depth:186.875km) in Argentina 30/12/2026 13:08 UTC, 2 thousand in MMI>=III.",
+   "title": "Green earthquake (Magnitude 6M, Depth:186.875km) in Argentina 30/12/2026 13:08 UTC, Few people affected in MMI IV.",
    "event": "Earthquake",
    "severity": "GREEN",
    "area": "Argentina",
