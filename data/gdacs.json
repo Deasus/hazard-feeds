@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-31T03:03:48Z",
+ "generated_at": "2026-12-31T03:18:56Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 116,
  "alerts": [
   {
-   "title": "Green earthquake (Magnitude 6.1M, Depth:72.102km) in South Of Java, Indonesia 31/12/2026 02:17 UTC, [unknown].",
+   "title": "Green earthquake (Magnitude 6M, Depth:67km) in South Of Java, Indonesia 31/12/2026 02:17 UTC, [unknown].",
    "event": "Earthquake",
    "severity": "GREEN",
    "area": "South Of Java, Indonesia",
    "onset": "Thu, 31 Dec 2026 02:32:30 GMT",
    "expires": null,
-   "lat": -9.4371,
-   "lng": 111.8742,
+   "lat": -9.4194,
+   "lng": 111.8264,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "EQ"
