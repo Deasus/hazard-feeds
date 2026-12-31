@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T08:54:03Z",
+ "generated_at": "2026-12-31T12:12:10Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 120,
+ "count": 121,
  "alerts": [
   {
    "title": "Green earthquake (Magnitude 6M, Depth:67km) in South Of Java, Indonesia 31/12/2026 02:17 UTC, [unknown].",
@@ -34,7 +34,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Nigeria",
-   "onset": "Thu, 31 Dec 2026 08:02:32 GMT",
+   "onset": "Thu, 31 Dec 2026 12:02:40 GMT",
    "expires": null,
    "lat": 10.767536518105489,
    "lng": 5.5528941501735645,
@@ -49,8 +49,8 @@
    "area": "Australia",
    "onset": "Thu, 31 Dec 2026 08:03:09 GMT",
    "expires": null,
-   "lat": -22.500868565892187,
-   "lng": 132.5187804510135,
+   "lat": -22.500702212492136,
+   "lng": 132.51796272246838,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -62,8 +62,8 @@
    "area": "Australia",
    "onset": "Thu, 31 Dec 2026 04:03:39 GMT",
    "expires": null,
-   "lat": -17.253370700345403,
-   "lng": 134.1740801594604,
+   "lat": -17.256404450340373,
+   "lng": 134.17236294663002,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -75,8 +75,8 @@
    "area": "Australia",
    "onset": "Thu, 31 Dec 2026 04:03:04 GMT",
    "expires": null,
-   "lat": -29.991731086172113,
-   "lng": 131.51248202957197,
+   "lat": -29.989760755073245,
+   "lng": 131.51130918015988,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -112,7 +112,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Argentina",
-   "onset": "Thu, 31 Dec 2026 08:03:39 GMT",
+   "onset": "Thu, 31 Dec 2026 12:04:25 GMT",
    "expires": null,
    "lat": -39.22488314726276,
    "lng": -63.570165270707484,
@@ -155,6 +155,19 @@
    "expires": null,
    "lat": 5.7684599442302265,
    "lng": 28.048758878545776,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Australia",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Australia",
+   "onset": "Thu, 31 Dec 2026 12:04:09 GMT",
+   "expires": null,
+   "lat": -23.294664386715194,
+   "lng": 131.88475439403075,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -244,8 +257,8 @@
    "area": "Australia",
    "onset": "Wed, 30 Dec 2026 21:04:15 GMT",
    "expires": null,
-   "lat": -17.523790198884875,
-   "lng": 134.36313350062915,
+   "lat": -17.52390287509362,
+   "lng": 134.36257296308264,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
