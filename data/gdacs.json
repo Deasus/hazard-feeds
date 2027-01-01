@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:25:01Z",
+ "generated_at": "2027-01-01T08:40:06Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 111,
  "alerts": [
@@ -1022,7 +1022,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Central African Republic, Chad",
-   "onset": "Fri, 01 Jan 2027 00:17:50 GMT",
+   "onset": "Fri, 01 Jan 2027 08:15:58 GMT",
    "expires": null,
    "lat": 7.809846863035866,
    "lng": 17.55279702463418,
@@ -1048,7 +1048,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Brazil",
-   "onset": "Fri, 01 Jan 2027 00:17:55 GMT",
+   "onset": "Fri, 01 Jan 2027 08:16:47 GMT",
    "expires": null,
    "lat": -1.5434442690133994,
    "lng": -52.15475570627118,
