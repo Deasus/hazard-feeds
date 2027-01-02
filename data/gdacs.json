@@ -1,8 +1,21 @@
 {
- "generated_at": "2027-01-02T15:59:22Z",
+ "generated_at": "2027-01-02T16:44:47Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 115,
+ "count": 116,
  "alerts": [
+  {
+   "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Tonga 02/01/2027 14:50 UTC, 1 thousand in 100km.",
+   "event": "Earthquake",
+   "severity": "GREEN",
+   "area": "Tonga",
+   "onset": "Sat, 02 Jan 2027 16:34:03 GMT",
+   "expires": null,
+   "lat": -15.482,
+   "lng": -176.1397,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "EQ"
+  },
   {
    "title": "Green notification for tropical cyclone NINE-27. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
    "event": "Tropical Cyclone",
