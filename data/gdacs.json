@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T13:58:10Z",
+ "generated_at": "2027-01-02T15:43:55Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 115,
  "alerts": [
@@ -1256,7 +1256,7 @@
    "event": "Flood",
    "severity": "GREEN",
    "area": "Bolivia",
-   "onset": "Sat, 02 Jan 2027 12:29:06 GMT",
+   "onset": "Sat, 02 Jan 2027 15:28:52 GMT",
    "expires": null,
    "lat": -19.6383679,
    "lng": -65.2751332,
