@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-02T17:00:05Z",
+ "generated_at": "2027-01-02T17:15:09Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
- "count": 116,
+ "count": 120,
  "alerts": [
   {
    "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Tonga 02/01/2027 14:50 UTC, 1 thousand in MMI IV.",
@@ -47,7 +47,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Australia",
-   "onset": "Sat, 02 Jan 2027 12:03:25 GMT",
+   "onset": "Sat, 02 Jan 2027 17:02:33 GMT",
    "expires": null,
    "lat": -16.33161945606738,
    "lng": 135.16890015237263,
@@ -73,7 +73,7 @@
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Australia",
-   "onset": "Sat, 02 Jan 2027 12:03:49 GMT",
+   "onset": "Sat, 02 Jan 2027 17:03:14 GMT",
    "expires": null,
    "lat": -19.02784847990716,
    "lng": 138.6493601959434,
@@ -108,6 +108,19 @@
    "_evCode": "WF"
   },
   {
+   "title": "Green forest fire notification in South Sudan, Central African Republic",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "South Sudan, Central African Republic",
+   "onset": "Sat, 02 Jan 2027 17:03:36 GMT",
+   "expires": null,
+   "lat": 6.417028786363213,
+   "lng": 26.50501131677681,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green earthquake (Magnitude 6M, Depth:186.875km) in Argentina 30/12/2026 13:08 UTC, Few people affected in MMI IV.",
    "event": "Earthquake",
    "severity": "GREEN",
@@ -121,14 +134,53 @@
    "_evCode": "EQ"
   },
   {
+   "title": "Green forest fire notification in South Sudan, Central African Republic",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "South Sudan, Central African Republic",
+   "onset": "Sat, 02 Jan 2027 17:03:46 GMT",
+   "expires": null,
+   "lat": 7.643993621503483,
+   "lng": 25.07640956037598,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Central African Republic",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Central African Republic",
+   "onset": "Sat, 02 Jan 2027 17:03:51 GMT",
+   "expires": null,
+   "lat": 7.187384398710269,
+   "lng": 24.151614410856602,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
+   "title": "Green forest fire notification in Central African Republic, Sudan",
+   "event": "Wildfire",
+   "severity": "GREEN",
+   "area": "Central African Republic, Sudan",
+   "onset": "Sat, 02 Jan 2027 17:03:56 GMT",
+   "expires": null,
+   "lat": 9.17818194124019,
+   "lng": 23.278374991967762,
+   "source": "GDACS",
+   "_gdacsLevel": "GREEN",
+   "_evCode": "WF"
+  },
+  {
    "title": "Green forest fire notification in Nigeria",
    "event": "Wildfire",
    "severity": "GREEN",
    "area": "Nigeria",
    "onset": "Thu, 31 Dec 2026 17:02:33 GMT",
    "expires": null,
-   "lat": 10.748838730257358,
-   "lng": 5.561212587170013,
+   "lat": 10.744362932428427,
+   "lng": 5.566129373001774,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -153,8 +205,8 @@
    "area": "Central African Republic, Sudan",
    "onset": "Sat, 02 Jan 2027 00:04:07 GMT",
    "expires": null,
-   "lat": 8.945767487193322,
-   "lng": 23.172470970554443,
+   "lat": 8.946487888177556,
+   "lng": 23.172124266745932,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -192,8 +244,8 @@
    "area": "Central African Republic",
    "onset": "Sat, 02 Jan 2027 00:04:50 GMT",
    "expires": null,
-   "lat": 8.220917133850342,
-   "lng": 23.28696097934642,
+   "lat": 8.196184706826749,
+   "lng": 23.26267573153294,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
@@ -218,8 +270,8 @@
    "area": "South Sudan, Central African Republic",
    "onset": "Sat, 02 Jan 2027 00:05:58 GMT",
    "expires": null,
-   "lat": 6.346422113377277,
-   "lng": 26.578383225452534,
+   "lat": 6.34276892174425,
+   "lng": 26.555850672854106,
    "source": "GDACS",
    "_gdacsLevel": "GREEN",
    "_evCode": "WF"
