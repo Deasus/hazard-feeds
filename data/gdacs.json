@@ -1,14 +1,14 @@
 {
- "generated_at": "2027-01-02T16:44:47Z",
+ "generated_at": "2027-01-02T17:00:05Z",
  "upstream": "https://www.gdacs.org/xml/rss.xml",
  "count": 116,
  "alerts": [
   {
-   "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Tonga 02/01/2027 14:50 UTC, 1 thousand in 100km.",
+   "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Tonga 02/01/2027 14:50 UTC, 1 thousand in MMI IV.",
    "event": "Earthquake",
    "severity": "GREEN",
    "area": "Tonga",
-   "onset": "Sat, 02 Jan 2027 16:34:03 GMT",
+   "onset": "Sat, 02 Jan 2027 16:32:34 GMT",
    "expires": null,
    "lat": -15.482,
    "lng": -176.1397,
